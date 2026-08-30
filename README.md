@@ -24,9 +24,3 @@ membuktikan kebenaran resmi kebijakan penggajian perusahaan, pajak, atau aspek
 legal di luar artefak yang direview. Status validasi domain adalah
 `DOMAIN_VALIDATED_BY_HRD_DIRECTOR` untuk paket validasi HRD/direktur yang
 tercatat.
-
-## Tidak Disertakan
-
-Paket ini sengaja tidak menyertakan secret lokal, folder dependency, cache hasil
-generate, binary executable, backup database mentah, dan arsip mentah penuh
-kasus temporal yang tidak diperlukan untuk review artikel biasa.
