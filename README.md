@@ -1,41 +1,32 @@
-# PAPA RMS TPR-IR Reproducibility Package
+# Reproduksibilitas PAPA RMS TPR-IR
 
-This repository is a review package for the manuscript on typed payroll-rule
-translation and temporal replay validation in the PAPA web-based RMS.
+Repositori ini adalah paket review untuk artikel ilmiah tentang translasi
+aturan penggajian bertipe dan validasi replay temporal pada RMS berbasis web
+PAPA.
 
-## Contents
+## Isi Paket
 
-- `engine-rms/` contains the Go/GRULE rule service, TPR-IR implementation,
-  semantic tests, and the cleaned differential-validation package.
-- `papa-web-public/` contains the public Laravel-side PAPA/RMS integration
-  source selected from `D:\PROJECT TA\papa-website-public`.
-- `evidence/` contains the reviewer-facing reports, manifests, claim boundary
-  matrix, domain-validation material, and curated temporal replay evidence.
-- `paper/` contains the revised manuscript files and rendered PDF copies.
-- `MANIFEST.json` and `MANIFEST.md` list every included file and checksum.
+- `engine-rms/` berisi layanan aturan Go/GRULE, implementasi TPR-IR, pengujian
+  semantik, dan paket differential validation yang sudah dibersihkan.
+- `papa-web-public/` berisi source integrasi PAPA/RMS sisi Laravel.
+- `evidence/` berisi laporan untuk reviewer, manifest, matriks batas klaim,
+  material validasi domain, dan bukti temporal replay yang sudah dikurasi.
+- `paper/` berisi file draft artikel.
+- `MANIFEST.json` dan `MANIFEST.md` mencatat setiap file yang disertakan beserta
+  checksum-nya.
 
-## Source Selection
+## Batas Klaim
 
-The package was assembled from the intended local projects:
+Bukti yang disertakan mendukung klaim teknis tentang validasi TPR-IR,
+kesesuaian differential, temporal replay, provenance, dan reproduksi lintas
+environment untuk artefak yang tercatat. Bukti ini tidak dengan sendirinya
+membuktikan kebenaran resmi kebijakan penggajian perusahaan, pajak, atau aspek
+legal di luar artefak yang direview. Status validasi domain adalah
+`DOMAIN_VALIDATED_BY_HRD_DIRECTOR` untuk paket validasi HRD/direktur yang
+tercatat.
 
-- Rule engine source: `D:\PROJECT TA\engine-rms`
-- Public PAPA source: `D:\PROJECT TA\papa-website-public`
-- Manuscript source: local reviewed manuscript outputs
+## Tidak Disertakan
 
-The private/local `papa-website-v2` repository was not used as the Laravel
-source for this package.
-
-## Claim Boundary
-
-The included evidence supports technical claims about TPR-IR validation,
-differential exactness, temporal replay, provenance, and cross-environment
-reproduction for the recorded artifacts. It does not by itself prove official
-company payroll-policy, tax, or legal correctness. The domain-validation status
-therefore remains `DOMAIN_VALIDATION_PENDING` until signed authorization is
-completed by an accountable domain expert.
-
-## Not Included
-
-The package intentionally excludes local secrets, dependency folders, generated
-caches, executable binaries, raw database backups, and full raw temporal case
-archives that are not necessary for ordinary article review.
+Paket ini sengaja tidak menyertakan secret lokal, folder dependency, cache hasil
+generate, binary executable, backup database mentah, dan arsip mentah penuh
+kasus temporal yang tidak diperlukan untuk review artikel biasa.

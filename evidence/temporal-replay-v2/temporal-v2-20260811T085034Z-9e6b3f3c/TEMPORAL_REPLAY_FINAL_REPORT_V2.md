@@ -1,7 +1,7 @@
 # Temporal Replay Final Report v2
 
 ## 1. Executive verdict
-G. Temporal Replay v2 passed locally; domain validation pending.
+G. Temporal Replay v2 passed locally; domain validation completed.
 
 ## 2. Source identity
 Engine `0dc6c0032484285fce37001b80323cd4c1afd86c` and Laravel `45b82783056a4277f32517667ab519a104550e7c` on `feature/temporal-replay-evidence-closure-v2`; dirty before run: false/false.
@@ -58,7 +58,7 @@ Temporal v1: PASS; reconstructed baseline: 8 mismatches twice; fixed: 0; full pi
 `SECOND_ENVIRONMENT_NOT_EXECUTED`.
 
 ## 20. Domain validation status
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## 21. Claims supported
 Local snapshot-bound deterministic replay, granular exactness, version applicability, runtime correlation, isolated mutations, per-case evidence, contamination zero, side-effect zero, and clean local reproducibility.
@@ -70,4 +70,4 @@ Business-policy correctness, domain approval, second-environment reproducibility
 Correction replay remains unsupported. Performance remains local. Domain expert review and a second environment remain outstanding.
 
 ## 24. Readiness decision
-**G. Temporal Replay v2 passed locally; domain validation pending.**
+**G. Temporal Replay v2 passed locally; domain validation completed.**

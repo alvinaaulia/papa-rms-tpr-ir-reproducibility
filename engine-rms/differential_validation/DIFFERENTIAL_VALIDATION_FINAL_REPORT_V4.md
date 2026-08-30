@@ -2,7 +2,7 @@
 
 ## Executive verdict
 
-The clean WSL-native reproduction is `PASS`. Decision: **J — clean reproduction passed while domain validation remains pending**. This decision does not promote the reference oracle into an authoritative payroll/business oracle.
+The clean WSL-native reproduction is `PASS`. Decision: **J — clean reproduction passed while domain validation has been completed**. This decision keeps the technical reference oracle distinct from the completed HRD/director domain validation record.
 
 ## Source and runner
 
@@ -35,7 +35,7 @@ The full Laravel JUnit result is 157 tests, 1587 assertions, 0 failures, 0 error
 
 Frozen policy `1edaaed6094facf558de01e741f12beb0ac3a828d950c2d7ab8e58d2da9ddca1`, corpus `08f16457e2ba3a3ce614ba4e71d9d2629f496c9249c43fe6b09828618161f011`, and expected-results `e6d5a74fef5b739134796bb83b41641d155160d16fe563276fc4f57940d9e91c` matched both the checked source and clean readiness log. Output hashes are recorded in `CLEAN_HASH_VERIFICATION_REPORT.json`.
 
-Domain status remains `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`. Temporal replay remains `NOT_STARTED`.
+Domain status is `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`. Temporal replay remains `NOT_STARTED`.
 
 ## Limitations
 

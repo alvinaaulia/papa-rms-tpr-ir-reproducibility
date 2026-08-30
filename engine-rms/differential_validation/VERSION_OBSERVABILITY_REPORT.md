@@ -17,5 +17,5 @@ Laravel validates that response provenance equals the locked manifest before cap
 
 ## Evidence
 
-The temporal experiment records 404 supported manifests and 808 exact replay attempts with version comparison enabled. Four targeted negative cases exercise corrupt facts, missing rule-version identity, unsupported schema, and missing output. Domain-policy approval remains `DOMAIN_VALIDATION_PENDING`.
+The temporal experiment records 404 supported manifests and 808 exact replay attempts with version comparison enabled. Four targeted negative cases exercise corrupt facts, missing rule-version identity, unsupported schema, and missing output. Domain-policy validation is completed as `DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 

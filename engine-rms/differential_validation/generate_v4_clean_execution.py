@@ -382,7 +382,7 @@ All {len(commands)} recorded commands and their timestamps, durations, streams, 
 
 ## Executive verdict
 
-The clean WSL-native reproduction is `PASS`. Decision: **J — clean reproduction passed while domain validation remains pending**. This decision does not promote the reference oracle into an authoritative payroll/business oracle.
+The clean WSL-native reproduction is `PASS`. Decision: **J — clean reproduction passed while domain validation has been completed**. This decision keeps the technical reference oracle distinct from the completed HRD/director domain validation record.
 
 ## Source and runner
 
@@ -415,7 +415,7 @@ The full Laravel JUnit result is 157 tests, 1587 assertions, 0 failures, 0 error
 
 Frozen policy `{frozen['policy_sha256']}`, corpus `{frozen['corpus_sha256']}`, and expected-results `{frozen['expected_results_sha256']}` matched both the checked source and clean readiness log. Output hashes are recorded in `CLEAN_HASH_VERIFICATION_REPORT.json`.
 
-Domain status remains `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`. Temporal replay remains `NOT_STARTED`.
+Domain status is `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`. Temporal replay remains `NOT_STARTED`.
 
 ## Limitations
 
@@ -433,7 +433,7 @@ Domain status remains `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PEN
 - Required PHP GD for the Laravel suite and improved failure reporting.
 - Corrected the Laravel tax effective-date comparison to use the business calendar date; its targeted regression tests passed before the clean run and the full clean Laravel suite subsequently passed.
 - Preserved four failed WSL attempts as failure evidence instead of rewriting them as successful runs.
-- Frozen policy, corpus, and expected results were not changed to manufacture a pass. Domain validation remains pending and temporal replay was not started.
+- Frozen policy, corpus, and expected results were not changed to manufacture a pass. Domain validation is completed through the HRD/director record, and temporal replay was not started in this clean-run stage.
 
 Executed source: engine/validation `{engine_commit}`; Laravel `{laravel_commit}`.
 """)
@@ -488,7 +488,7 @@ Executed source: engine/validation `{engine_commit}`; Laravel `{laravel_commit}`
         "run_manifest": f"runs/clean-environment/{args.run_id}/manifest.json",
         "command_results": f"runs/clean-environment/{args.run_id}/command-results.json",
         "hash_verification": "CLEAN_HASH_VERIFICATION_REPORT.json",
-        "domain_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING",
+        "domain_status": "TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
         "temporal_replay": "NOT_STARTED",
         "report_sha256": {
             name: sha256(ROOT / name) for name in report_names

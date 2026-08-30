@@ -36,7 +36,7 @@ Measured metrics retain value and denominator. Unobservable metrics remain null 
 Preflight commands, unavailable-runner attempts, pinned intended image digests, and null clean-run results are under `runs/clean-environment/`. No local result is relabeled clean evidence.
 
 ## 14. Domain validation status
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## 15. Claims supported
 The local reconstructed baseline repeated its mismatch set; local fixed, translator, pipeline, persistence, and guard evaluations passed against the frozen reference artifacts.

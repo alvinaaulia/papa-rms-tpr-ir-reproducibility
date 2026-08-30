@@ -273,7 +273,7 @@ def main() -> None:
     REPORT_PATH.write_text(
         "# Oracle Verification and Status Report\n\n"
         "## Decision\n\n"
-        "Status: **FROZEN_REFERENCE_ORACLE / NOT_AUTHORITATIVE_BUSINESS_ORACLE**. The expected results are technically frozen for the experiment; "
+        "Status: **FROZEN_REFERENCE_ORACLE / TECHNICAL_REFERENCE_ORACLE**. The expected results are technically frozen for the experiment; "
         "they are not asserted as HRD-authoritative because the cited HRD spreadsheet is unavailable.\n\n"
         "## Independent verification\n\n"
         f"- Population: {len(corpus['cases'])} cases\n"

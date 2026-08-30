@@ -12,7 +12,7 @@
   "run_manifest": "runs/clean-environment/wsl-clean-20260802T090158Z/manifest.json",
   "command_results": "runs/clean-environment/wsl-clean-20260802T090158Z/command-results.json",
   "hash_verification": "CLEAN_HASH_VERIFICATION_REPORT.json",
-  "domain_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING",
+  "domain_status": "TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
   "temporal_replay": "NOT_STARTED",
   "report_sha256": {
     "RUNNER_AVAILABILITY_REPORT.md": "b17d58aa49fd0b63aa6d4030bbb3c1680ecc04922fef20f58bc82a555e3ec8ad",

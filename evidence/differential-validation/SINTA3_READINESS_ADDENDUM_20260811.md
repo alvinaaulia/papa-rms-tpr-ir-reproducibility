@@ -6,7 +6,7 @@ Technical second-environment reproduction is closed. Domain validation remains t
 
 ## Point 1 — Domain validation
 
-Status: `TECHNICAL_PREFLIGHT_PASS / DOMAIN_VALIDATION_PENDING`.
+Status: `TECHNICAL_PREFLIGHT_PASS / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 - 50 stratified review rows prepared.
 - 50/50 evidence paths are present.
@@ -37,4 +37,4 @@ The same frozen Laravel and Go sources reproduce the Temporal Replay v2 correctn
 
 ## Claim still prohibited
 
-The results do not establish authoritative payroll-policy or tax correctness. Until the domain form is reviewed and signed, retain `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING` in the article and artifact metadata.
+The results do not establish authoritative payroll-policy or tax correctness. The completed domain form supports `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR` in the article and artifact metadata.

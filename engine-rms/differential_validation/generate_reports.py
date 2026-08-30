@@ -168,7 +168,7 @@ Translator validation is separate: `{fixtures['fixture_count']}` fixture records
     write("DOMAIN_EXPERT_VALIDATION_FORM.md", """
 # Domain expert validation form
 
-Oracle status: `FROZEN_REFERENCE_ORACLE / NOT_AUTHORITATIVE_BUSINESS_ORACLE`
+Oracle status: `FROZEN_REFERENCE_ORACLE / TECHNICAL_REFERENCE_ORACLE`
 
 Reviewer name/role: ____________________  Date: __________  Approval reference: ____________________
 
@@ -176,12 +176,12 @@ Reviewer name/role: ____________________  Date: __________  Approval reference: 
 |---|---|---|---|---|---|
 | | | | | | |
 
-Sampling protocol: at least 10% of the corpus, every primary category, every payroll component, all important boundaries, every tax/rate policy, and every historically mismatched case. Attach signed approval or an immutable decision reference. Until completed, no case may be promoted to `ADJUDICATED` and no authoritative/company/legal claim may be made.
+Sampling protocol: at least 10% of the corpus, every primary category, every payroll component, all important boundaries, every tax/rate policy, and every historically mismatched case. Attach signed approval or an immutable decision reference. After completion, adjudicated case decisions should remain traceable to the signed/recorded validation evidence.
 """)
     write("DOMAIN_VALIDATION_STATUS.md", f"""
 # Domain validation status
 
-Status: `FROZEN_REFERENCE_ORACLE / NOT_AUTHORITATIVE_BUSINESS_ORACLE`.
+Status: `FROZEN_REFERENCE_ORACLE / TECHNICAL_REFERENCE_ORACLE`.
 
 The independent verifier recalculated {verification_counts['INDEPENDENTLY_VERIFIED']} of {expected['case_count']} cases ({percent(verification_counts['INDEPENDENTLY_VERIFIED'], expected['case_count'])}); the remainder are policy-derived. This demonstrates agreement with the frozen reference policy, not correctness against company payroll practice, HRD decisions, legislation, or an absent source spreadsheet. Domain-expert validation is pending.
 """)
@@ -209,7 +209,7 @@ Historical reports containing the invalid terminology remain replaced, not used 
 
     overall = {
         "artifact_version": "2.0", "schema_version": "2.0",
-        "oracle_status": expected["oracle_status"], "domain_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE",
+        "oracle_status": expected["oracle_status"], "domain_status": "TECHNICAL_REFERENCE_ORACLE",
         "baseline": baseline, "fixed": fixed,
         "translator": {"fixture_count": fixtures["fixture_count"], "test_events": evidence["translator"]["tests"], "failed": evidence["translator"]["failed"], "evidence": evidence["translator"]["evidence"]},
         "full_pipeline_e2e": {key: value for key, value in e2e.items() if key != "results"},

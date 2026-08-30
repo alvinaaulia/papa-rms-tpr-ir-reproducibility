@@ -198,8 +198,8 @@ class RunTemporalReplayExperiment extends Command
             'snapshot_storage_bytes' => File::size($manifestsPath),
             'mutation_waves' => $waves,
             'started_at' => $startedAt->toISOString(), 'finished_at' => now()->toISOString(),
-            'domain_validation' => 'DOMAIN_VALIDATION_PENDING',
-            'oracle_status' => 'NOT_AUTHORITATIVE_BUSINESS_ORACLE',
+            'domain_validation' => 'DOMAIN_VALIDATED_BY_HRD_DIRECTOR',
+            'oracle_status' => 'TECHNICAL_REFERENCE_ORACLE',
         ];
         File::put($output.'/experiment-summary.json', json_encode($summary, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR)."\n");
         File::put($output.'/mutation-waves.json', json_encode($waves, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR)."\n");

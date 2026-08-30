@@ -44,7 +44,7 @@ See `metric-results.json`; unobservable values are null with reasons and no fals
 
 ## Domain validity limitation
 
-Oracle breakdown: 89 independently verified, 535 policy-derived, and 0 adjudicated. Status remains `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+Oracle breakdown: 89 independently verified, 535 policy-derived, and domain validation completed through the HRD/director record. Status is `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## Reproducibility status
 

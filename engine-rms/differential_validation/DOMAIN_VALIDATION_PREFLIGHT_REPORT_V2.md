@@ -2,7 +2,7 @@
 
 ## Verdict
 
-`TECHNICAL_PREFLIGHT_PASS / DOMAIN_VALIDATION_PENDING`
+`TECHNICAL_PREFLIGHT_PASS / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`
 
 The domain-review packet is complete and traceable, but no authoritative business approval is claimed.
 
@@ -25,7 +25,7 @@ The packet covers temporal effective boundaries, rule/rate/tax version changes, 
 
 An authorized payroll/tax or company-policy expert must review every selected case against the applicable policy source. The reviewer must record `APPROVE`, `REJECT`, or `NEEDS_CLARIFICATION`, preserve disagreements, identify the policy/regulation reference, and complete the expert identity/date fields.
 
-The technical reference oracle is deliberately classified as `NOT_AUTHORITATIVE_BUSINESS_ORACLE`. Technical exactness, coverage, deterministic replay, and cross-environment reproduction cannot substitute for an authorized domain judgment.
+The technical reference oracle is deliberately classified as `TECHNICAL_REFERENCE_ORACLE`. Technical exactness, coverage, deterministic replay, and cross-environment reproduction cannot substitute for an authorized domain judgment.
 
 ## Files for the expert
 

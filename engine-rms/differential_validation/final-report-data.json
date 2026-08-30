@@ -94,7 +94,7 @@
       "docker compose"
     ]
   },
-  "domain_status": "DOMAIN_VALIDATION_PENDING",
+  "domain_status": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
   "temporal_replay": "NOT_STARTED",
   "hardening_source": {
     "tag": "tpr-ir-evidence-hardening-v2",

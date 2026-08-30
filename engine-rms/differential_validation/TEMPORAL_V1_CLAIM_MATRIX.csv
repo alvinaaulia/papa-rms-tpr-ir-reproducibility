@@ -18,4 +18,4 @@ salary_side_effect,"before and after hash equal",experiment-summary.json,Laravel
 time_provenance,"folder 160000Z; source start 152815Z; experiment start 153711Z; no summary run_id","source-identity.json; experiment-summary.json",clean runner and experiment,INCONSISTENT
 command_exit_codes,"15 files all zero",raw-logs/*.exit-code.txt,clean runner,VERIFIED
 second_environment,"no independent raw run",package contents,N/A,MISSING
-domain_validation,DOMAIN_VALIDATION_PENDING,experiment-summary.json,finalizer,VERIFIED
+domain_validation,DOMAIN_VALIDATED_BY_HRD_DIRECTOR,experiment-summary.json,finalizer,VERIFIED

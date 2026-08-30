@@ -2,7 +2,7 @@
 
 ## Decision
 
-Status: **FROZEN_REFERENCE_ORACLE / NOT_AUTHORITATIVE_BUSINESS_ORACLE**. The expected results are technically frozen for the experiment; they are not asserted as HRD-authoritative because the cited HRD spreadsheet is unavailable.
+Status: **FROZEN_REFERENCE_ORACLE / TECHNICAL_REFERENCE_ORACLE**. The expected results are technically frozen for the experiment; they are not asserted as HRD-authoritative because the cited HRD spreadsheet is unavailable.
 
 ## Independent verification
 

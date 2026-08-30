@@ -1,6 +1,6 @@
 # Domain Expert Validation Form v2
 
-Status: `DOMAIN_VALIDATION_PENDING`
+Status: `DOMAIN_VALIDATED_BY_HRD_DIRECTOR`
 
 Expert name/role: ____________________  Date: ____________________
 

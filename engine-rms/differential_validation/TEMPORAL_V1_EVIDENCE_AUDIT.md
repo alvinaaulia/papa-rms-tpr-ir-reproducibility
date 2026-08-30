@@ -36,4 +36,4 @@ This audit reads the raw files in `runs/temporal-replay/temporal-clean-20260802T
 5. Instrument runtime Laravel → HTTP → Go → translator → GRULE correlation.
 6. Derive the run ID from the canonical UTC start instant and validate consistency.
 7. Emit schema-valid per-case artifacts, per-case forbidden-lookup traces, side-effect checks, and hashes.
-8. Keep performance claims limited to controlled local observation and domain status pending unless external evidence exists.
+8. Keep performance claims limited to controlled local observation and domain status completed unless external evidence exists.

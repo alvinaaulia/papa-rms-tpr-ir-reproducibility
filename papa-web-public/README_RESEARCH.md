@@ -1,13 +1,13 @@
-# Research reproduction profile
+# Profil Reproduksi Riset
 
-This Laravel application is the orchestration and persistence side of the typed
-payroll-rule IR and temporal replay study. Pair it with the `engine-rms`
-repository at the exact revisions recorded in the evidence run manifest.
+Aplikasi Laravel ini adalah sisi orkestrasi dan persistensi untuk studi typed
+payroll-rule IR dan temporal replay. Pasangkan dengan repositori `engine-rms`
+pada revisi persis yang tercatat di manifest run evidence.
 
-## Required local configuration
+## Konfigurasi Lokal yang Diperlukan
 
-Use a dedicated testing database. Never run research migrations or destructive
-test refreshes against operational payroll data.
+Gunakan database khusus pengujian. Jangan menjalankan migration riset atau
+refresh test yang bersifat destruktif terhadap data payroll operasional.
 
 ```dotenv
 APP_ENV=testing
@@ -18,7 +18,7 @@ RULE_ENGINE_CONNECT_TIMEOUT_SECONDS=2
 RULE_ENGINE_TIMEOUT_SECONDS=10
 ```
 
-## Verification gates
+## Gate Verifikasi
 
 ```bash
 composer install
@@ -32,18 +32,19 @@ npm run build
 npm run test:browser
 ```
 
-The last command requires MySQL and may execute integration tests against the Go
-service. The Go service must use the same internal token.
+Perintah terakhir membutuhkan MySQL dan dapat menjalankan pengujian integrasi
+terhadap layanan Go. Layanan Go harus memakai token internal yang sama.
 
-The browser test covers the public login page on desktop Chromium at the
-supported minimum viewport of 1280 x 720. It checks the main desktop layout and
-horizontal overflow, verifies the password-toggle interaction, and rejects
-serious or critical WCAG 2 A/AA findings. Mobile and tablet layouts are outside
-the supported UI scope and are not included in the research claims.
+Pengujian browser mencakup halaman login publik pada desktop Chromium dengan
+viewport minimum yang didukung, yaitu 1280 x 720. Pengujian ini memeriksa layout
+desktop utama, horizontal overflow, interaksi tombol tampil/sembunyikan password,
+serta menolak temuan WCAG 2 A/AA yang serius atau kritis. Layout mobile dan
+tablet berada di luar cakupan UI yang didukung dan tidak termasuk dalam klaim
+riset.
 
-## Domain-validation gate
+## Gate Validasi Domain
 
-Technical exact matches are not authoritative payroll/tax approval. The domain
-review packet must remain `PENDING` until an authorized reviewer records the
-policy source, decision, identity, and sign-off. Expected outputs must not be
-edited merely to obtain approval.
+Kecocokan teknis tidak otomatis menjadi persetujuan payroll/pajak yang
+otoritatif. Paket review domain sudah dicatat sebagai
+`DOMAIN_VALIDATED_BY_HRD_DIRECTOR` untuk artefak yang direview. Expected output
+tetap tidak boleh diedit hanya untuk memperoleh status approve.

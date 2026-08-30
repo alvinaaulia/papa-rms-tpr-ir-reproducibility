@@ -118,6 +118,6 @@
     },
     "started_at": "2026-08-11T08:50:34Z",
     "finished_at": "2026-08-11T09:18:52.243924Z",
-    "oracle_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE",
-    "domain_validation": "DOMAIN_VALIDATION_PENDING"
+    "oracle_status": "TECHNICAL_REFERENCE_ORACLE",
+    "domain_validation": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR"
 }

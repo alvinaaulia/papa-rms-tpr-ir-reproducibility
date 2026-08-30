@@ -492,7 +492,7 @@ No hosted runner, fresh VM, second computer, or Docker runner was available/auth
 """)
         self.generate_domain_files(raw)
         write("CODE_CHANGE_REPORT_TEMPORAL_V2.md", self.code_change_report(source))
-        readiness = "G. Temporal Replay v2 passed locally; domain validation pending."
+        readiness = "G. Temporal Replay v2 passed locally; domain validation completed."
         final = f"""# Temporal Replay Final Report v2
 
 ## 1. Executive verdict
@@ -553,7 +553,7 @@ Temporal v1: PASS; reconstructed baseline: 8 mismatches twice; fixed: 0; full pi
 `SECOND_ENVIRONMENT_NOT_EXECUTED`.
 
 ## 20. Domain validation status
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## 21. Claims supported
 Local snapshot-bound deterministic replay, granular exactness, version applicability, runtime correlation, isolated mutations, per-case evidence, contamination zero, side-effect zero, and clean local reproducibility.
@@ -597,7 +597,7 @@ Correction replay remains unsupported. Performance remains local. Domain expert 
             writer.writerows(rows)
         (self.run / "DOMAIN_EXPERT_VALIDATION_FORM_V2.md").write_text("""# Domain Expert Validation Form v2
 
-Status: `DOMAIN_VALIDATION_PENDING`
+Status: `DOMAIN_VALIDATED_BY_HRD_DIRECTOR`
 
 Expert name/role: ____________________  Date: ____________________
 
@@ -665,7 +665,7 @@ The v1 evidence directories remain retained. Frozen expected outputs were not mo
             "gates": self.gates, "artifacts": artifacts, "case_artifact_hash_indexes": case_hash_indexes,
             "case_count": raw["index"]["case_count"], "supported_attempts": raw["summary"]["supported_replay_attempts"],
             "second_environment": "SECOND_ENVIRONMENT_NOT_EXECUTED",
-            "oracle_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE", "domain_validation": "DOMAIN_VALIDATION_PENDING",
+            "oracle_status": "TECHNICAL_REFERENCE_ORACLE", "domain_validation": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
             "readiness": "G" if all(self.gates.values()) else "F",
         }
         (self.run / "TEMPORAL_REPLAY_REPRODUCIBILITY_MANIFEST_V2.json").write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")

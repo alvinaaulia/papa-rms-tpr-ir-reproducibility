@@ -1,14 +1,14 @@
 # PAPA Web
 
-PAPA is the Laravel orchestration, authorization, audit, and persistence
-application paired with the `engine-rms` typed payroll rule engine. This public
-repository supports reproducible evaluation of rule translation, deterministic
-execution, payroll persistence, and temporal replay.
+PAPA adalah aplikasi Laravel untuk orkestrasi, otorisasi, audit, dan persistensi
+yang dipasangkan dengan typed payroll rule engine `engine-rms`. Repositori
+publik ini mendukung evaluasi yang dapat direproduksi untuk translasi rule,
+eksekusi deterministik, persistensi payroll, dan temporal replay.
 
-## Safe local setup
+## Setup Lokal Aman
 
-Use a dedicated test database. Never point research migrations or test commands
-at operational payroll data.
+Gunakan database khusus pengujian. Jangan arahkan migration riset atau perintah
+test ke data payroll operasional.
 
 ```bash
 cp .env.example .env
@@ -19,11 +19,12 @@ php artisan migrate --env=testing --force
 npm run build
 ```
 
-The `.env` file must use a database name containing `test`, for example
-`website_papa_v2_testing`. Set `RULE_ENGINE_URL` and
-`RULE_ENGINE_INTERNAL_TOKEN` to the same protected Go service used by the test.
+File `.env` harus memakai nama database yang mengandung kata `test`, misalnya
+`website_papa_v2_testing`. Atur `RULE_ENGINE_URL` dan
+`RULE_ENGINE_INTERNAL_TOKEN` ke layanan Go terlindungi yang sama dengan yang
+dipakai oleh test.
 
-## Verification
+## Verifikasi
 
 ```bash
 php artisan test --stop-on-failure
@@ -33,28 +34,29 @@ npm run build
 npm run test:browser
 ```
 
-The browser gate targets desktop Chromium at the supported minimum viewport of
-1280 x 720. It checks the public login screen's main layout, password-toggle
-interaction, horizontal overflow, and serious/critical WCAG 2 A/AA violations.
-Mobile and tablet layouts are outside the supported UI scope and are not part of
-the publication claims. Install the browser once with `npx playwright install chromium`.
+Gate browser menargetkan desktop Chromium pada viewport minimum yang didukung,
+yaitu 1280 x 720. Pemeriksaan mencakup layout utama halaman login publik,
+interaksi tampil/sembunyikan password, horizontal overflow, serta pelanggaran
+WCAG 2 A/AA yang serius atau kritis. Layout mobile dan tablet berada di luar
+cakupan UI yang didukung dan bukan bagian dari klaim publikasi. Browser cukup
+diinstal sekali dengan `npx playwright install chromium`.
 
-Cross-language and clean-environment evidence is produced from the paired
-`engine-rms/differential_validation` package. Every publication claim must use
-the exact engine and web commits recorded in its run manifest.
+Bukti cross-language dan clean-environment dihasilkan dari paket pasangan
+`engine-rms/differential_validation`. Setiap klaim publikasi harus memakai commit
+engine dan web yang persis tercatat di run manifest.
 
-## Research claim boundary
+## Batas Klaim Riset
 
-The evidence demonstrates deterministic agreement with the frozen synthetic
-reference policy. It does not independently certify compliance with a specific
-company policy, tax regulation, or legal jurisdiction. Those claims require an
-authorized domain expert's completed review packet.
+Bukti menunjukkan kesesuaian deterministik terhadap frozen synthetic reference
+policy. Bukti tersebut tidak secara mandiri mensertifikasi kepatuhan terhadap
+kebijakan perusahaan tertentu, regulasi pajak, atau yurisdiksi hukum. Klaim
+semacam itu harus mengacu pada paket review domain yang sudah selesai.
 
-See [README_RESEARCH.md](README_RESEARCH.md) for the concise reproduction
-profile. Security issues should be reported privately to the repository owner.
+Lihat [README_RESEARCH.md](README_RESEARCH.md) untuk profil reproduksi ringkas.
+Isu keamanan sebaiknya dilaporkan secara privat kepada pemilik repositori.
 
-## License and data availability
+## Lisensi dan Ketersediaan Data
 
-Source code is available in this repository under the MIT License. Test data in
-the paired research package is synthetic; no operational employee payroll data
-is required for reproduction.
+Source code tersedia di repositori ini dengan lisensi MIT. Data pengujian pada
+paket riset pasangan bersifat sintetis; tidak ada data payroll karyawan
+operasional yang diperlukan untuk reproduksi.

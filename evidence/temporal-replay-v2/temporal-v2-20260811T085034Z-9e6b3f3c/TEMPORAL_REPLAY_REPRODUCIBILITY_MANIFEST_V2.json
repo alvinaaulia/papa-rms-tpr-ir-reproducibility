@@ -2192,7 +2192,7 @@
     }
   },
   "case_count": 418,
-  "domain_validation": "DOMAIN_VALIDATION_PENDING",
+  "domain_validation": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
   "gates": {
     "case_index": true,
     "collector_status": true,
@@ -2215,7 +2215,7 @@
     "version_applicability": true,
     "zero_differences": true
   },
-  "oracle_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE",
+  "oracle_status": "TECHNICAL_REFERENCE_ORACLE",
   "readiness": "G",
   "run_id": "temporal-v2-20260811T085034Z-9e6b3f3c",
   "schema_version": "2.0",

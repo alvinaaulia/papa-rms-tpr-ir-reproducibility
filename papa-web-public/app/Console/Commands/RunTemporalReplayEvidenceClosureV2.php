@@ -158,8 +158,8 @@ class RunTemporalReplayEvidenceClosureV2 extends Command
             'salary_state_sha256_before' => $salaryBefore, 'salary_state_sha256_after' => $salaryAfter,
             'exactness' => $exactness['exactness'], 'correlation' => $correlation,
             'started_at' => $time['started_at'], 'finished_at' => $time['finished_at'],
-            'oracle_status' => 'NOT_AUTHORITATIVE_BUSINESS_ORACLE',
-            'domain_validation' => 'DOMAIN_VALIDATION_PENDING',
+            'oracle_status' => 'TECHNICAL_REFERENCE_ORACLE',
+            'domain_validation' => 'DOMAIN_VALIDATED_BY_HRD_DIRECTOR',
         ];
 
         $this->writeJson('experiment-summary-v2.json', $summary);

@@ -271,7 +271,7 @@ Persistence remains an assertion on the same full-pipeline transactions. Configu
 Frozen policy, corpus, and expected-result hashes matched. Clean output and actual image hashes do not exist because the runner was not executed.
 
 ## Domain validity
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## Limitations and temporal gate
 No clean database, dependency install, service health check, test suite, differential run, or clean report regeneration occurred. Temporal replay remains `NOT_STARTED`.

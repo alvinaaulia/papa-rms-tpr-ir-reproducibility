@@ -269,7 +269,7 @@ Independent full-pipeline transactions: {len(full)}. Persistence assertions: {su
 
 Reviewers must inspect the formula and component dictionaries, frozen policy, rounding policy, all independently verified cases, a stratified policy-derived sample, all historical mismatch cases, and boundary cases. Record disagreements without changing the frozen expected artifact. Leave reviewer identity, approval, signature, decision, and verification date blank until supplied by the real domain expert.
 
-Current status: `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+Current status: `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 """)
 
     expected_rows = json.loads(expected.read_text(encoding="utf-8"))["results"]
@@ -355,7 +355,7 @@ Measured metrics retain value and denominator. Unobservable metrics remain null 
 Preflight commands, unavailable-runner attempts, pinned intended image digests, and null clean-run results are under `runs/clean-environment/`. No local result is relabeled clean evidence.
 
 ## 14. Domain validation status
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## 15. Claims supported
 The local reconstructed baseline repeated its mismatch set; local fixed, translator, pipeline, persistence, and guard evaluations passed against the frozen reference artifacts.

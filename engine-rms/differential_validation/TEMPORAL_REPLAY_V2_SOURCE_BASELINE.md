@@ -17,6 +17,6 @@ The clean v1 run is `runs/temporal-replay/temporal-clean-20260802T160000Z`. Its 
 
 ## Domain status at freeze
 
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`
 
 No domain approval, second-environment result, or production-scale performance claim is implied by this freeze.

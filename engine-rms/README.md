@@ -1,25 +1,25 @@
 # RMS Typed Payroll Rule Engine
 
-Go/GRULE execution service and reproducible validation package for the typed
-payroll-rule IR and temporal replay study.
+Layanan eksekusi Go/GRULE dan paket validasi yang dapat direproduksi untuk studi
+typed payroll-rule IR dan temporal replay.
 
-## Local service
+## Layanan Lokal
 
-Requirements: Go 1.26.6 or newer. The service listens only on
-`127.0.0.1:8081` by default.
+Kebutuhan: Go 1.26.6 atau lebih baru. Secara default, layanan hanya mendengarkan
+pada `127.0.0.1:8081`.
 
 ```bash
 export RULE_ENGINE_INTERNAL_TOKEN='replace-with-a-long-random-secret'
 go run .
 ```
 
-Configure the Laravel application with the same `RULE_ENGINE_INTERNAL_TOKEN`.
-Set `RULE_ENGINE_ADDR` only when a different bind address is required. A
-non-loopback deployment must use a token and a protected network segment.
+Konfigurasikan aplikasi Laravel dengan `RULE_ENGINE_INTERNAL_TOKEN` yang sama.
+Atur `RULE_ENGINE_ADDR` hanya jika membutuhkan bind address berbeda. Deployment
+non-loopback harus memakai token dan segmen jaringan yang terlindungi.
 
-## Verification
+## Verifikasi
 
-Fast unit/security gate:
+Gate unit/security cepat:
 
 ```bash
 go test -short ./... -count=1 -timeout=3m
@@ -27,36 +27,37 @@ go vet ./...
 go run golang.org/x/vuln/cmd/govulncheck@latest ./...
 ```
 
-Cross-language integration gate (requires the public Laravel repository as
-sibling `../papa-website-public` and PHP dependencies installed):
+Gate integrasi cross-language membutuhkan repositori Laravel publik sebagai
+sibling `../papa-website-public` dan dependency PHP sudah terpasang:
 
 ```bash
 go test ./... -count=1 -timeout=10m
 ```
 
-Robustness/performance smoke gates:
+Smoke gate robustness/performance:
 
 ```bash
 go test -run '^$' -fuzz '^FuzzExecuteHTTPTrustBoundary$' -fuzztime=10s -timeout=45s
 go test -run '^$' -bench '^BenchmarkRuleEngineScale$' -benchtime=1x -benchmem -timeout=3m
 ```
 
-The benchmark covers 1, 10, and 50 rules. Higher scales require a dedicated
-performance protocol and are not part of the supported scalability claim.
+Benchmark mencakup 1, 10, dan 50 rules. Skala yang lebih tinggi membutuhkan
+protokol performance khusus dan bukan bagian dari klaim skalabilitas yang
+didukung.
 
-Research artifacts, schemas, raw run manifests, and their validation scripts
-are under `differential_validation/`. Domain decisions intentionally remain
-pending until completed by an authorized payroll/tax reviewer.
+Artefak riset, schema, raw run manifest, dan skrip validasinya berada di
+`differential_validation/`. Keputusan domain untuk artefak yang direview sudah
+dicatat sebagai `DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
-## Research claim boundary
+## Batas Klaim Riset
 
-The evidence supports deterministic translation/execution and replay for the
-frozen synthetic corpus. It does not by itself establish legal payroll or tax
-correctness for every organization or jurisdiction.
+Bukti mendukung translasi/eksekusi deterministik dan replay untuk frozen
+synthetic corpus. Bukti ini tidak dengan sendirinya menetapkan kebenaran legal
+payroll atau pajak untuk setiap organisasi atau yurisdiksi.
 
-## Data availability
+## Ketersediaan Data
 
-The Go source, synthetic evidence, and paired Laravel source are publicly
-available at the commit identities recorded in each run manifest. Start with
-`differential_validation/CURRENT_EVIDENCE.md`; historical reports are retained
-for provenance but are not the basis of the current claim.
+Source Go, bukti sintetis, dan source Laravel pasangan tersedia secara publik
+pada identitas commit yang tercatat di setiap run manifest. Mulai dari
+`differential_validation/CURRENT_EVIDENCE.md`; laporan historis dipertahankan
+untuk provenance, tetapi bukan dasar klaim saat ini.

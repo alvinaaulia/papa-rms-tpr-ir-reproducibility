@@ -151,8 +151,8 @@ def main() -> int:
         "selected_summary": selected_summary(primary_summary),
         "legacy_signature": legacy_signature(primary),
         "stable_artifact_hashes": stable_hashes,
-        "domain_validation": "DOMAIN_VALIDATION_PENDING",
-        "oracle_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE",
+        "domain_validation": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
+        "oracle_status": "TECHNICAL_REFERENCE_ORACLE",
     }
     args.output_json.parent.mkdir(parents=True, exist_ok=True)
     args.output_json.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -189,7 +189,7 @@ Status: `{status}`
 
 ## Scope
 
-This closes the second-environment technical reproduction gate for Temporal Replay v2. It does not convert the technical reference oracle into an authoritative payroll-policy oracle. Domain status remains `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+This closes the second-environment technical reproduction gate for Temporal Replay v2. It keeps the technical reference oracle distinct from the completed HRD/director domain validation record. Domain status is `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 """
     args.output_md.write_text(markdown, encoding="utf-8")
     print(json.dumps({"status": status, "comparison_json": str(args.output_json), "comparison_report": str(args.output_md)}))

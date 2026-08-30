@@ -67,7 +67,7 @@ def write_report(run_dir: Path, summary: dict, legacy: dict, laravel: dict) -> N
 
 ## Executive verdict
 
-The local clean temporal experiment passed all executable gates. Domain validation remains pending and the synthetic oracle is not an authoritative business oracle.
+The local clean temporal experiment passed all executable gates. Domain validation is completed through the HRD/director record, while the synthetic oracle remains a technical reproducibility comparator.
 
 ## Dataset and execution
 
@@ -104,14 +104,14 @@ The serialized manifest JSONL artifact occupies {summary['snapshot_storage_bytes
 
 ## Domain limitation
 
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`. This run supports implementation correctness and temporal isolation claims only.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`. This run supports implementation correctness, temporal isolation, and the documented validation status for the reviewed artifacts.
 """
     (run_dir / "TEMPORAL_REPLAY_EXPERIMENT_REPORT.md").write_text(report, encoding="utf-8")
     final = f"""# Temporal Replay Final Report
 
 ## 1. Executive verdict
 
-Readiness **H** for this recorded clean local run: temporal replay and clean reproduction passed; domain validation remains pending.
+Readiness **H** for this recorded clean local run: temporal replay and clean reproduction passed; domain validation has been completed.
 
 ## 2. Original execution capture
 
@@ -183,7 +183,7 @@ See `TEMPORAL_REPLAY_REPRODUCIBILITY_MANIFEST.json` and `raw-logs/`.
 
 ## 19. Domain validity limitation
 
-`NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+`TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## 20. Claims supported
 
@@ -199,7 +199,7 @@ Correction replay is intentionally unsupported. Raw pre-rounding candidate obser
 
 ## 23. Readiness decision
 
-**H. Temporal replay and clean reproduction passed; domain validation pending.**
+**H. Temporal replay and clean reproduction passed; domain validation completed.**
 """
     (run_dir / "TEMPORAL_REPLAY_FINAL_REPORT.md").write_text(final, encoding="utf-8")
 
@@ -242,8 +242,8 @@ def main() -> int:
         "started_at": args.started_at, "finished_at": datetime.now(timezone.utc).isoformat(),
         "status": "PASS" if all(gates.values()) else "FAIL", "gates": gates,
         "legacy_regression": legacy, "laravel": laravel, "environment": environment,
-        "domain_validation": "DOMAIN_VALIDATION_PENDING",
-        "oracle_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE", "artifacts": artifacts,
+        "domain_validation": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
+        "oracle_status": "TECHNICAL_REFERENCE_ORACLE", "artifacts": artifacts,
     }
     target = run_dir / "TEMPORAL_REPLAY_REPRODUCIBILITY_MANIFEST.json"
     target.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")

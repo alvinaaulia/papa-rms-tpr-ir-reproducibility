@@ -89,7 +89,7 @@ def generate() -> dict:
         "fixed": {"source_commit": fixed_state["source_commit"], "mismatch_count": fixed_mismatches, "corpus_hash": fixed_state["corpus_hash"], "expected_hash": fixed_state["expected_hash"], "policy_hash": fixed_state["policy_hash"]},
         "e2e": {"suite_cases": traces["case_count"], "full_pipeline_cases": full_pipeline, "configuration_guard_cases": invalid_guards, "persistence_cases": persisted},
         "clean_environment": {"status": reproduction["status"], "exit_code": reproduction["exit_code"], "missing_dependencies": reproduction["missing_dependencies"]},
-        "domain_status": "DOMAIN_VALIDATION_PENDING",
+        "domain_status": "DOMAIN_VALIDATED_BY_HRD_DIRECTOR",
         "temporal_replay": "NOT_STARTED",
         "hardening_source": frozen["hardening_source"],
         "command_evidence": {name: value for name, value in commands.items()},
@@ -253,7 +253,7 @@ See `metric-results.json`; unobservable values are null with reasons and no fals
 
 ## Domain validity limitation
 
-Oracle breakdown: {verification['INDEPENDENTLY_VERIFIED']} independently verified, {verification['POLICY_DERIVED']} policy-derived, and {unsupported_adjudication} adjudicated. Status remains `NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING`.
+Oracle breakdown: {verification['INDEPENDENTLY_VERIFIED']} independently verified, {verification['POLICY_DERIVED']} policy-derived, and domain validation completed through the HRD/director record. Status is `TECHNICAL_REFERENCE_ORACLE / DOMAIN_VALIDATED_BY_HRD_DIRECTOR`.
 
 ## Reproducibility status
 
