@@ -1,0 +1,589 @@
+/* Notifikasi gagal drag status (mengganti window.alert) */
+.task-management-page .task-flash-messages {
+    position: fixed;
+    top: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10050;
+    max-width: min(92vw, 440px);
+    width: 100%;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+.task-management-page .task-flash-item {
+    pointer-events: auto;
+    margin-bottom: 0.5rem;
+    animation: taskFlashIn 0.22s ease-out;
+    border-radius: 10px;
+}
+.task-management-page .task-flash-item.task-flash-item--out {
+    opacity: 0;
+    transform: translateY(-6px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+@keyframes taskFlashIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Board: Unassign (menggantikan item di menu ⋮) */
+.task-management-page .task-board-unassign-link {
+    color: #ea580c !important;
+    font-weight: 600;
+}
+.task-management-page .task-board-unassign-link:hover {
+    color: #c2410c !important;
+    text-decoration: underline !important;
+}
+
+/* List: assign — lingkaran abu seperti avatar ? (ikon user-plus) */
+.task-management-page .task-list-assign-circle {
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    border: none;
+    padding: 0;
+    background-color: #e5e7eb;
+    color: #6b7280;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-right: 6px;
+    vertical-align: middle;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+.task-management-page .task-list-assign-circle:hover {
+    background-color: #d1d5db;
+    color: #4b5563;
+}
+.task-management-page .task-list-assign-circle:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.35);
+}
+.task-management-page .task-list-assign-circle i {
+    font-size: 10px;
+    line-height: 1;
+}
+
+/* Hapus penugasan — kontras jelas (list aksi) */
+.task-management-page .task-unassign-list-btn {
+    color: #ea580c !important;
+}
+.task-management-page .task-unassign-list-btn:hover {
+    color: #c2410c !important;
+}
+
+.task-management-page .section-header h1 {
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.task-management-page .section-body {
+    background-color: #f5f7fb;
+}
+
+/* Header card (judul proyek, status, action) */
+.task-management-page .task-header-card {
+    border-radius: 16px;
+    border: none;
+    background: #ffffff;
+}
+
+.task-management-page .task-project-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.task-management-page .task-project-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #ecfdf3;
+    color: #166534;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.task-management-page .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    display: inline-block;
+    margin-right: 4px;
+    background-color: #22c55e;
+}
+
+.task-management-page .avatar-stack {
+    display: inline-flex;
+    align-items: center;
+}
+
+.task-management-page .avatar-stack img {
+    display: none;
+}
+
+.task-management-page .avatar-stack .avatar-initial {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: #e11d48;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -8px;
+    cursor: pointer;
+}
+
+.task-management-page .avatar-stack .avatar-initial:first-child {
+    margin-left: 0;
+}
+
+/* Avatar di header assigned members (fallback jika tanpa .avatar-stack) */
+.task-management-page .assigned-group img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    object-fit: cover;
+}
+
+.task-management-page .assigned-label {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.task-management-page .btn-header {
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 14px;
+}
+
+.task-management-page .btn-header.btn-primary {
+    background: #e11d48;
+    border-color: #e11d48;
+}
+
+.task-management-page .btn-primary:hover,
+.task-management-page .btn-primary:focus,
+.task-management-page .btn-primary:active {
+    background-color: #c92a2a !important;
+    border-color: #c92a2a !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+/* Toggle Board / List + filter */
+.task-management-page .task-view-toggle {
+    border-radius: 16px;
+    border: none;
+    background: #ffffff;
+}
+
+.task-management-page .task-view-tabs .nav-link {
+    border-radius: 999px;
+    padding: 6px 18px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.task-management-page .task-view-tabs .nav-link.active {
+    background: #111827;
+    color: #ffffff;
+}
+
+.task-management-page .task-view-filters .form-control-sm {
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+/* BOARD VIEW */
+.task-management-page .task-board-wrapper {
+    display: flex;
+    align-items: flex-start;
+    overflow-x: auto;
+    padding: 4px 2px 12px;
+    gap: 16px;
+}
+
+.task-management-page .task-column {
+    background: linear-gradient(180deg, #f9fafb 0%, #f3f4f6 100%);
+    border-radius: 18px;
+    padding: 14px 12px 10px;
+    width: 280px;
+    flex: 0 0 280px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.06);
+}
+
+.task-management-page .task-column:last-child {
+    margin-right: 0;
+}
+
+.task-management-page .task-column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.task-management-page .task-column-title {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: #6b7280;
+}
+
+.task-management-page .task-column-count {
+    font-size: 12px;
+    font-weight: 600;
+    color: #9ca3af;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: #e5e7eb;
+}
+
+.task-management-page .btn-add-card {
+    color: #9ca3af;
+    border-radius: 999px;
+}
+
+.task-management-page .task-column-body {
+    min-height: 40px;
+    padding-top: 2px;
+}
+
+.task-management-page .task-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 12px 12px 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+    cursor: grab;
+    border: 1px solid transparent;
+    transition: box-shadow 0.15s ease, transform 0.12s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.task-management-page .task-card.is-dragging {
+    opacity: .8;
+    transform: scale(1.01);
+    cursor: grabbing;
+}
+
+.task-management-page .task-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    gap: 4px;
+}
+
+.task-management-page .task-card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.task-management-page .task-card-description {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.task-management-page .task-card-footer {
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+.task-management-page .task-card:hover {
+    box-shadow: 0 16px 30px rgba(15, 23, 42, 0.12);
+    transform: translateY(-1px);
+    border-color: #e5e7eb;
+}
+
+.task-management-page .task-card-dropdown {
+    margin-top: 0;
+}
+
+.task-management-page .task-card-dropdown .dropdown-menu {
+    min-width: 150px;
+    padding: 4px 0;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);
+    font-size: 13px;
+}
+
+.task-management-page .task-card-dropdown .dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    color: #374151;
+}
+
+.task-management-page .task-card-dropdown .dropdown-item i {
+    font-size: 12px;
+}
+
+.task-management-page .task-card-dropdown .dropdown-item:hover,
+.task-management-page .task-card-dropdown .dropdown-item:focus {
+    background-color: #f3f4f6;
+    color: #111827;
+}
+
+.task-management-page .task-card-dropdown .dropdown-item.text-danger:hover,
+.task-management-page .task-card-dropdown .dropdown-item.text-danger:focus {
+    background-color: #fef2f2;
+    color: #b91c1c;
+}
+
+.task-management-page .task-card-menu-trigger {
+    color: #9ca3af;
+}
+
+.task-management-page .task-card-menu-trigger:hover {
+    color: #4b5563;
+}
+
+.task-management-page .task-card-meta i {
+    font-size: 12px;
+}
+
+.task-management-page .task-assignee-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    background-color: #e11d48;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 6px;
+}
+
+.task-management-page .task-assignee-avatar-unassigned {
+    background-color: #e5e7eb;
+    color: #6b7280;
+}
+
+.task-management-page .task-dropzone {
+    border-radius: 12px;
+    transition: background-color .15s ease, border-color .15s ease;
+}
+
+.task-management-page .task-dropzone.dropzone-active,
+.task-management-page .task-column.dropzone-active .task-column-body {
+    background-color: #e5e7eb;
+    border: 1px dashed #9ca3af;
+}
+
+/* STATUS DOT COLORS */
+.task-management-page .status-dot-purple {
+    background-color: #7c3aed;
+}
+
+.task-management-page .status-dot-yellow {
+    background-color: #facc15;
+}
+
+.task-management-page .status-dot-orange {
+    background-color: #fb923c;
+}
+
+.task-management-page .status-dot-green {
+    background-color: #22c55e;
+}
+
+/* Badges (priority / status) */
+.task-management-page .task-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.task-management-page .task-badge-low {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.task-management-page .task-badge-medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.task-management-page .task-badge-high {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.task-management-page .task-badge-success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.task-management-page .task-badge-bug {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+/* LIST VIEW */
+.task-management-page .task-list-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.task-management-page .task-list-group {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 14px 14px 10px;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.04);
+}
+
+.task-management-page .task-list-group-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.task-management-page .task-list-group-title {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: #6b7280;
+}
+
+.task-management-page .task-table thead th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: #9ca3af;
+    border-top: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.task-management-page .task-table tbody td {
+    font-size: 13px;
+    color: #111827;
+    vertical-align: middle;
+    border-top: none;
+    border-bottom: 1px solid #f3f4f6;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.task-management-page .task-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.task-management-page .task-row {
+    cursor: grab;
+}
+
+.task-management-page .task-row.is-dragging {
+    opacity: .8;
+    background-color: #f9fafb;
+}
+
+.task-management-page .task-list-body.dropzone-active {
+    background-color: #f3f4f6;
+}
+
+.task-management-page .drag-handle-cell {
+    width: 32px;
+}
+
+.task-management-page .drag-handle {
+    color: #9ca3af;
+    cursor: grab;
+}
+
+.task-management-page .task-assignee {
+    font-size: 13px;
+    color: #4b5563;
+}
+
+/* Avatar kecil lingkaran di modal assign (reuse gaya dari project-management) */
+.task-management-page .member-avatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Pencil icon for inline edit - tampil saat hover row */
+.task-management-page .task-name-edit-pencil {
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+.task-management-page .task-row:hover .task-name-edit-pencil,
+.task-management-page .task-name-wrapper:focus-within .task-name-edit-pencil {
+    opacity: 1;
+}
+
+/* List: edit & delete hanya tampil saat hover row (tanpa kolom Action) */
+.task-management-page .task-row-actions {
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    white-space: nowrap;
+}
+.task-management-page .task-row:hover .task-row-actions {
+    opacity: 1;
+}
+.task-management-page .task-row-actions-cell {
+    width: 70px;
+    min-width: 70px;
+}
+
+@media (max-width: 991.98px) {
+    .task-management-page .task-header-card .card-body {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .task-management-page .task-header-actions {
+        margin-top: 12px;
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .task-management-page .task-board-wrapper {
+        padding-bottom: 14px;
+    }
+}
+
+/* Modal: backdrop tidak terlalu gelap agar halaman tetap terlihat dan tidak terasa "layar hitam" */
+body.modal-open .modal-backdrop {
+    opacity: 0.4;
+}
+

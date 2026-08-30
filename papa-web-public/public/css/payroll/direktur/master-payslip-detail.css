@@ -1,0 +1,259 @@
+﻿.salary-detail-page {
+    font-family: "Poppins", sans-serif;
+}
+
+.salary-detail-header {
+    gap: 12px;
+}
+
+.salary-detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.salary-detail-card {
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.salary-detail-card .card-header {
+    border-bottom: 1px solid #e5e7eb;
+    background: #fff;
+    padding: 1rem 1.25rem;
+}
+
+.salary-employee-name {
+    font-weight: 700;
+    color: #111827;
+}
+
+.salary-employee-meta {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.detail-field {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #fff;
+    height: 100%;
+}
+
+.detail-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.detail-field div {
+    color: #111827;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.detail-field .is-strong {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.detail-field-notes {
+    background: #f8fafc;
+}
+
+.assessment-notes-content {
+    white-space: normal;
+    line-height: 1.5;
+}
+
+.assessment-notes-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.assessment-notes-content.is-empty {
+    color: #9ca3af;
+    font-style: italic;
+}
+
+.assessment-table-block {
+    border: 1px solid #dbe3ef;
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.assessment-table-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #334155;
+    padding: 8px 10px;
+    background: #f8fafc;
+    border-bottom: 1px solid #dbe3ef;
+}
+
+.assessment-table {
+    margin-bottom: 0;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.assessment-table th,
+.assessment-table td {
+    font-size: 12px;
+    vertical-align: top;
+    padding: 8px 10px;
+    color: #1f2937;
+    border-color: #dbe3ef;
+}
+
+.assessment-table th {
+    background: #f1f5f9;
+    font-weight: 700;
+}
+
+.assessment-table td {
+    word-break: break-word;
+}
+
+.assessment-table-two-col th:first-child,
+.assessment-table-two-col td:first-child {
+    width: 220px;
+}
+
+.assessment-table-two-col td:first-child {
+    background: #f8fafc;
+    font-weight: 600;
+    color: #475569;
+}
+
+.assessment-table-detail th:nth-child(2),
+.assessment-table-detail td:nth-child(2),
+.assessment-table-detail th:nth-child(3),
+.assessment-table-detail td:nth-child(3) {
+    width: 110px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-badge-active {
+    background: #e8f7ec;
+    color: #166534;
+}
+
+.status-badge-inactive {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.history-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.history-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #fff;
+}
+
+.history-item-title {
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.history-item-meta {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.history-empty {
+    text-align: center;
+    color: #6b7280;
+    border: 1px dashed #d1d5db;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.salary-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6b7280;
+}
+
+.salary-empty-state i {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+.salary-modal .modal-content {
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.15);
+}
+
+.salary-modal .modal-header {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+}
+
+.salary-modal .modal-body {
+    padding: 1.25rem 1.5rem;
+}
+
+.salary-modal .modal-footer {
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+}
+
+.salary-modal .form-group label {
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 768px) {
+    .salary-detail-actions {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .salary-detail-actions .btn {
+        width: 100%;
+    }
+
+    .assessment-table-two-col th:first-child,
+    .assessment-table-two-col td:first-child {
+        width: 160px;
+    }
+
+    .assessment-table-detail th:nth-child(2),
+    .assessment-table-detail td:nth-child(2),
+    .assessment-table-detail th:nth-child(3),
+    .assessment-table-detail td:nth-child(3) {
+        width: 88px;
+    }
+}
+

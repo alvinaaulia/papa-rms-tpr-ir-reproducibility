@@ -1,0 +1,159 @@
+.employee-payslip-page .page-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.employee-payslip-page .page-title {
+    margin: 0;
+    color: #111827;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.employee-payslip-page .page-subtitle {
+    margin-top: 4px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.main-content.employee-payslip-page .payslip-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.main-content.employee-payslip-page .payslip-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 18px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.employee-payslip-page .payslip-card-title {
+    margin: 0;
+    color: #111827;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.employee-payslip-page .payslip-card-subtitle {
+    margin-top: 3px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.main-content.employee-payslip-page .payslip-table {
+    min-width: 820px;
+}
+
+.main-content.employee-payslip-page .payslip-table thead th {
+    border-top: 0;
+    border-bottom: 1px solid #e5e7eb;
+    color: #475569;
+    background: #f8fafc;
+    font-size: 12px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.main-content.employee-payslip-page .payslip-table tbody td {
+    vertical-align: middle;
+}
+
+.employee-payslip-page .period-title {
+    color: #111827;
+    font-weight: 800;
+}
+
+.employee-payslip-page .period-meta {
+    margin-top: 2px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.employee-payslip-page .amount-net {
+    color: #15803d;
+    font-weight: 800;
+}
+
+.employee-payslip-page .amount-deduction {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+.employee-payslip-page .table-state td {
+    height: 220px;
+    vertical-align: middle;
+}
+
+.employee-payslip-page .table-state-content,
+.employee-payslip-page .empty-state {
+    display: flex;
+    min-height: 220px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+    color: #64748b;
+}
+
+.employee-payslip-page .state-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+.employee-payslip-page .state-title {
+    color: #111827;
+    font-weight: 800;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.detail-table th,
+.detail-table td {
+    border: 1px solid #d1d5db;
+    padding: 6px 8px;
+    font-size: 12px;
+}
+
+.detail-table th {
+    background: #f3f4f6;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.border-box {
+    border: 1px solid #000;
+    padding: 8px;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .employee-payslip-page .page-heading,
+    .employee-payslip-page .payslip-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}

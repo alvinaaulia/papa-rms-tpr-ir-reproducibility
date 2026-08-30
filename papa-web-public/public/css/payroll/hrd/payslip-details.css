@@ -1,0 +1,351 @@
+.payslip-detail-page .content-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e8edf3;
+    box-shadow: none;
+}
+
+.payslip-detail-page .content-card-header {
+    padding: 16px 18px;
+    border-bottom: 1px solid #edf1f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.payslip-detail-page .content-card-body {
+    padding: 16px 18px;
+}
+
+.payslip-detail-page .content-card-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+}
+
+.payslip-detail-page .content-card-subtitle {
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.payslip-detail-page .loading-state {
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #64748b;
+}
+
+.payslip-detail-page .detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 12px;
+}
+
+.payslip-detail-page .detail-field {
+    border: 1px solid #e8edf3;
+    border-radius: 8px;
+    background: #ffffff;
+    padding: 8px 10px;
+}
+
+.payslip-detail-page .detail-field label {
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.02em;
+}
+
+.payslip-detail-page .detail-field .form-control[readonly] {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    color: #1f2937;
+    font-weight: 600;
+    padding: 0;
+    min-height: auto;
+    height: auto;
+}
+
+.payslip-detail-page .salary-map-title {
+    margin-top: 16px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.payslip-detail-page .salary-summary-map {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 12px;
+}
+
+.payslip-detail-page .summary-map-item {
+    border: 1px solid #e8edf3;
+    border-radius: 8px;
+    background: #fff;
+    padding: 8px 10px;
+    min-height: 78px;
+}
+
+.payslip-detail-page .summary-map-label {
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.payslip-detail-page .summary-map-value {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #1f2937;
+}
+
+.payslip-detail-page .summary-map-subvalue {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #1f2937;
+}
+
+.payslip-detail-page .detail-section-divider {
+    margin: 14px 0 12px;
+    border-top: 1px solid #edf1f6;
+}
+
+.payslip-detail-page .detail-section-title {
+    font-size: 14px;
+    color: #334155;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.payslip-detail-page .proof-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.payslip-detail-page .proof-preview {
+    min-height: 210px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.payslip-detail-page .proof-empty-icon {
+    color: #94a3b8;
+    text-align: center;
+}
+
+.payslip-detail-page .proof-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.payslip-detail-page .proof-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+}
+
+.payslip-detail-page .component-breakdown-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.payslip-detail-page .component-breakdown-grid.integrated {
+    margin-top: 2px;
+}
+
+.payslip-detail-page .component-breakdown-card {
+    border: 1px solid #e8edf3;
+    border-radius: 8px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.payslip-detail-page .component-breakdown-card.earning {
+    box-shadow: inset 3px 0 0 #22c55e;
+}
+
+.payslip-detail-page .component-breakdown-card.deduction {
+    box-shadow: inset 3px 0 0 #ef4444;
+}
+
+.payslip-detail-page .component-breakdown-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 10px;
+    border-bottom: 1px solid #e8edf3;
+    background: #f8fafc;
+}
+
+.payslip-detail-page .component-breakdown-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #334155;
+}
+
+.payslip-detail-page .component-breakdown-total {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.payslip-detail-page .component-breakdown-list {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 260px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.payslip-detail-page .component-breakdown-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 7px 8px;
+    border: 1px solid #edf1f6;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.payslip-detail-page .component-breakdown-label {
+    min-width: 0;
+    color: #1e293b;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.payslip-detail-page .component-breakdown-amount {
+    white-space: nowrap;
+    color: #1f2937;
+    font-size: 11px;
+    font-weight: 700;
+    padding-top: 1px;
+}
+
+.payslip-detail-page .component-breakdown-meta {
+    margin-top: 3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.payslip-detail-page .component-kind {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.payslip-detail-page .component-kind.tax {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.payslip-detail-page .component-kind.rule {
+    background: #e0f2fe;
+    color: #075985;
+}
+
+.payslip-detail-page .component-breakdown-empty {
+    border: 1px dashed #d1d5db;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #64748b;
+    text-align: center;
+    padding: 14px 10px;
+    font-size: 11px;
+}
+
+.payslip-detail-page .detail-footer-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.payslip-detail-page .detail-footer-actions .btn {
+    min-width: 128px;
+    font-weight: 700;
+}
+
+.payslip-detail-page .modal-content {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.payslip-detail-page .modal-header {
+    border-bottom: 1px solid #eef2f7;
+}
+
+.payslip-detail-page .modal-footer {
+    border-top: 1px solid #eef2f7;
+}
+
+@media (max-width: 991.98px) {
+    .payslip-detail-page .detail-grid,
+    .payslip-detail-page .salary-summary-map {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .payslip-detail-page .component-breakdown-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .payslip-detail-page .detail-grid,
+    .payslip-detail-page .salary-summary-map {
+        grid-template-columns: 1fr;
+    }
+
+    .payslip-detail-page .content-card-header,
+    .payslip-detail-page .content-card-body {
+        padding: 16px;
+    }
+
+    .payslip-detail-page .detail-footer-actions {
+        justify-content: stretch;
+    }
+
+    .payslip-detail-page .detail-footer-actions .btn {
+        width: 100%;
+    }
+}

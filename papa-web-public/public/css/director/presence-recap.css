@@ -1,0 +1,142 @@
+.presence-recap-form-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: flex-end;
+}
+
+.presence-recap-form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.presence-recap-label {
+    color: #d51c48;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+
+
+.presence-recap-action {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.presence-recap-kry-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #d51c48;
+    margin-bottom: 0.2rem;
+    padding-left: 20px;
+}
+
+.presence-recap-kry-subtitle {
+    color: #6c757d;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    padding-left: 20px;
+}
+
+.btn-filter {
+    background-color: #d51c48 !important;
+    border-color: #d51c48 !important;
+    border-radius: 20px !important;
+    color: #ffffff !important;
+    font-size: 15px !important;
+    min-width: 8rem !important;
+}
+
+.btn-filter:hover {
+    background-color: #ff557d !important;
+    border-color: #ff557d !important;
+    color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+    .presence-recap-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .presence-recap-form-row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .presence-recap-btn {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .presence-recap-action {
+        justify-content: center;
+    }
+
+    .presence-recap-title,
+    .presence-recap-lead {
+        padding-left: 15px;
+    }
+}
+
+.presence-recap-summary-box {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    color: #212529;
+    font-size: 0.95rem;
+}
+
+/* Tabel rekap absensi */
+.presence-recap-table-wrap .table {
+    margin-bottom: 0;
+    color: #212529;
+}
+
+.presence-recap-table-wrap .table thead th {
+    background-color: #D51C48 !important;
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+    border: none;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.presence-recap-table-wrap .table tbody td {
+    color: #212529 !important;
+    font-size: 0.9rem;
+    padding: 0.7rem 1rem;
+    vertical-align: middle;
+    border-color: #dee2e6;
+    background-color: #fff;
+}
+
+.presence-recap-table-wrap .table tbody tr:nth-child(even) td {
+    background-color: #f8f9fa;
+}
+
+.presence-recap-table-wrap .table tbody tr.table-secondary td {
+    background-color: #e9ecef !important;
+    color: #212529 !important;
+    font-weight: 600;
+}
+
+.presence-recap-table-wrap .table-bordered {
+    border: 1px solid #dee2e6;
+}
+
+.presence-recap-table-wrap .table-bordered th,
+.presence-recap-table-wrap .table-bordered td {
+    border: 1px solid #dee2e6;
+}
+
+@media (max-width: 1200px) {
+    .presence-recap-form-row {
+        gap: 1rem;
+    }
+}

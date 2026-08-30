@@ -1,0 +1,134 @@
+.summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 0 0 20px;
+        }
+
+        .summary-card,
+        .content-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, .04);
+        }
+
+        .summary-card {
+            padding: 18px;
+        }
+
+        .summary-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            color: #64748b;
+            margin-bottom: 8px;
+        }
+
+        .summary-value {
+            font-size: 28px;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .summary-note {
+            margin-top: 6px;
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .content-card-header {
+            padding: 18px 20px;
+            border-bottom: 1px solid #eef2f7;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .content-card-title {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .content-card-subtitle {
+            margin-top: 4px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .content-card-body {
+            padding: 20px;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .status-paid {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .table thead th {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: .07em;
+            color: #64748b;
+            border-top: 0;
+            white-space: nowrap;
+        }
+
+        .table-state-row td {
+            height: 220px;
+            padding: 0;
+            vertical-align: middle;
+        }
+
+        .table-state-content {
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-align: center;
+            color: #64748b;
+        }
+
+        .table-state-content i {
+            font-size: 24px;
+            color: #6777ef;
+        }
+
+        .table-state-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .empty-state-box {
+            text-align: center;
+            padding: 42px 20px;
+            color: #64748b;
+        }
+
+        .empty-state-box i {
+            font-size: 30px;
+            color: #cbd5e1;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 992px) {
+            .summary-grid {
+                grid-template-columns: 1fr;
+            }
+        }

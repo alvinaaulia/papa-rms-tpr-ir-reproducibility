@@ -1,0 +1,274 @@
+/* Ringkasan kinerja — direktur (sesuai mockup) */
+.performance-summary-page .title-report-director {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #c62828;
+    margin-bottom: 0.25rem;
+    padding-left: 0;
+}
+
+.performance-summary-page .subtitle-report-director {
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+
+.performance-summary-page .section-header h1 {
+    color: #5a5c69;
+    font-weight: 700;
+}
+
+.btn-cetak-laporan {
+    background-color: #c62828 !important;
+    border: none;
+    color: #fff !important;
+    font-weight: 600;
+    padding: 0.55rem 1.25rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(198, 40, 40, 0.25);
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-cetak-laporan:visited,
+.btn-cetak-laporan:focus,
+.btn-cetak-laporan:active {
+    background-color: #c62828 !important;
+    color: #fff !important;
+}
+
+.btn-cetak-laporan:focus {
+    box-shadow: 0 0 0 0.2rem rgba(198, 40, 40, 0.25) !important;
+}
+
+.btn-cetak-laporan:hover {
+    background-color: #b71c1c !important;
+    color: #fff !important;
+    box-shadow: 0 3px 10px rgba(198, 40, 40, 0.35);
+}
+
+.btn-cetak-laporan i {
+    margin-right: 0.45rem;
+    font-size: 0.85em;
+}
+
+.card-performance-summary {
+    border-radius: 12px;
+    background: #fff;
+}
+
+.performance-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f1f3f5;
+}
+
+.toolbar-block {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.toolbar-length .toolbar-label,
+.toolbar-length .toolbar-suffix {
+    font-size: 0.875rem;
+    color: #5c6370;
+    white-space: nowrap;
+}
+
+.toolbar-filters {
+    flex: 1 1 auto;
+    justify-content: end;
+    flex-wrap: nowrap;
+    min-width: 0;
+}
+
+.toolbar-filters .perf-select {
+    min-width: 140px;
+    max-width: 200px;
+}
+
+.toolbar-search-menu {
+    margin-left: auto;
+    gap: 0.65rem;
+}
+
+.performance-summary-page .performance-toolbar select.form-control-sm.perf-select {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    color: #344054;
+    background-color: #fff;
+    box-sizing: border-box;
+    height: calc(1.5em + 0.5rem + 2px);
+    max-height: none;
+    padding: 0 1.75rem 0 0.5rem;
+    font-size: 0.875rem;
+    line-height: calc(1.5em + 0.5rem);
+    vertical-align: middle;
+    -webkit-appearance: none;
+    appearance: none;
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    background-size: 0.65rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b7280' d='M3 4.5L6 7.5L9 4.5'/%3E%3C/svg%3E");
+}
+
+
+.perf-search-wrap {
+    position: relative;
+    min-width: 200px;
+    max-width: 320px;
+    flex: 1 1 200px;
+}
+
+.perf-search-wrap .fa-search {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 0.85rem;
+    pointer-events: none;
+}
+
+.perf-search-wrap input {
+    padding-left: 2.25rem;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.btn-icon-menu {
+    width: 38px;
+    height: 31px;
+    padding: 0;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background: #fff;
+    color: #344054;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icon-menu:hover {
+    background: #f8f9fa;
+    color: #1f2937;
+}
+
+.table-performance-summary {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table-performance-summary thead th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+    color: #5c6370;
+    border: none;
+    border-bottom: 1px solid #eef1f4;
+    padding: 14px 12px;
+    background: #fff;
+    vertical-align: middle;
+}
+
+.table-performance-summary thead th.sortable {
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.table-performance-summary thead th.sortable:hover {
+    color: #c62828;
+}
+
+.perf-sort-icon {
+    margin-left: 0.35rem;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.table-performance-summary tbody td {
+    font-size: 14px;
+    color: #1f2937;
+    border: none;
+    border-bottom: 1px solid #f3f4f6;
+    padding: 16px 12px;
+    vertical-align: middle;
+}
+
+.table-performance-summary tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-performance-summary tbody tr:hover td {
+    background-color: #fafbfc;
+}
+
+.perf-score {
+    font-variant-numeric: tabular-nums;
+}
+
+.perf-table-wrap {
+    border-radius: 8px;
+}
+
+.perf-pagination .page-link {
+    border-radius: 6px;
+    margin: 0 2px;
+    color: #344054;
+    border-color: #e5e7eb;
+}
+
+.perf-pagination .page-item.active .page-link {
+    background-color: #c62828;
+    border-color: #c62828;
+}
+
+@media (max-width: 991px) {
+    .toolbar-search-menu {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .perf-search-wrap {
+        max-width: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .toolbar-filters {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+}
+
+@media print {
+    .no-print,
+    .main-sidebar,
+    .navbar-bg,
+    .main-navbar,
+    .section-header,
+    .footer,
+    .dropdown-menu {
+        display: none !important;
+    }
+
+    .main-content {
+        padding-top: 0 !important;
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    .performance-summary-page .card-performance-summary {
+        box-shadow: none !important;
+    }
+
+    .table-performance-summary tbody td,
+    .table-performance-summary thead th {
+        border-color: #ddd !important;
+    }
+}

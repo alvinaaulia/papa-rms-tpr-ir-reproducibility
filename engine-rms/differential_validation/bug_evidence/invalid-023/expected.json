@@ -1,0 +1,24 @@
+{
+  "case_id": "INVALID-023",
+  "primary_category": "INVALID_INPUT",
+  "secondary_categories": [
+    "CANONICAL_TPR_IR"
+  ],
+  "verification_status": "INDEPENDENTLY_VERIFIED",
+  "verifier": "independent-fraction-verifier-v2",
+  "verifier_id": "independent-fraction-verifier-v2",
+  "verification_method": "Exact Fraction recalculation with separately implemented HALF_UP quantizer",
+  "verification_timestamp": "2026-08-01T09:01:08.539358+00:00",
+  "adjudication_reference": null,
+  "expected_hash": "b37da2939782f3fcb43f9caf2a39954b7a64ba6860c5cc5abfdb8d3254259f3d",
+  "policy_hash": "1edaaed6094facf558de01e741f12beb0ac3a828d950c2d7ab8e58d2da9ddca1",
+  "notes": "No disagreement with primary reference calculator.",
+  "expected_status": "REJECTED",
+  "expected_error_code": "INVALID_FACT_TYPE",
+  "components": [],
+  "trace": [
+    {
+      "reason": "Invalid guard case; no payroll amount is expected."
+    }
+  ]
+}

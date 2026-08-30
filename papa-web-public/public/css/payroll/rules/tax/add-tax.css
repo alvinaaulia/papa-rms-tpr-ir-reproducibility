@@ -1,0 +1,147 @@
+.tax-page-layout.tax-add-layout {
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --tax-header-radius: 4px;
+    --tax-card-radius: 4px;
+    --tax-label-color: #111827;
+    --tax-form-padding-y: 24px;
+    --tax-form-padding-x: 40px;
+    --tax-form-max-width: 1080px;
+    --tax-field-gap: 16px;
+    --tax-action-gap: 24px;
+    max-width: var(--content-shell-max-width, 1520px);
+    width: 100%;
+    margin: 1rem auto 0;
+    padding-left: var(--content-shell-gutter, 1.5rem);
+    padding-right: var(--content-shell-gutter, 1.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    box-sizing: border-box;
+}
+
+.section.tax-add-layout > *:first-child {
+    margin-top: 0;
+}
+
+.tax-add-layout > .card {
+    margin-bottom: 0;
+}
+
+.tax-add-layout .tax-header-card,
+.tax-add-layout .tax-form-card {
+    border-radius: var(--tax-card-radius) !important;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    margin: 0;
+}
+
+.tax-add-layout .tax-form-card {
+    margin-bottom: 1rem;
+}
+
+.tax-add-layout .tax-header-card {
+    border-radius: var(--tax-header-radius) !important;
+}
+
+.tax-add-layout .tax-header-card > .tax-header-card-body {
+    padding: var(--space-2) 20px;
+    background: #fff;
+    border-radius: var(--tax-header-radius) !important;
+}
+
+.tax-add-layout .tax-header-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+}
+
+.tax-add-layout .tax-header-copy {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.tax-add-layout .tax-summary-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.tax-add-layout .tax-summary-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.tax-add-layout .tax-back-btn {
+    white-space: nowrap;
+}
+
+.tax-add-layout .tax-form-card > .card-body {
+    padding: var(--tax-form-padding-y) var(--tax-form-padding-x);
+}
+
+.tax-add-layout .tax-form-shell {
+    width: 100%;
+    max-width: var(--tax-form-max-width);
+    margin: 0 auto;
+    display: grid;
+    row-gap: var(--tax-field-gap);
+}
+
+.tax-add-layout .tax-form-card .form-group {
+    margin-bottom: 0 !important;
+}
+
+.tax-add-layout .tax-form-shell > .form-group,
+.tax-add-layout .tax-form-shell > .form-row,
+.tax-add-layout .tax-form-shell > .tax-form-actions {
+    margin: 0 !important;
+}
+
+.tax-add-layout .tax-form-shell .form-row .form-group {
+    margin-bottom: 0 !important;
+}
+
+.tax-add-layout .tax-form-shell > .tax-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: var(--tax-action-gap) !important;
+}
+
+.tax-add-layout .tax-form-card .form-group > label,
+.tax-add-layout .tax-form-card .form-group .control-label {
+    color: var(--tax-label-color) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.35px !important;
+}
+
+@media (max-width: 767px) {
+    .tax-page-layout.tax-add-layout {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .tax-add-layout .tax-form-card > .card-body,
+    .tax-add-layout .tax-header-card > .tax-header-card-body {
+        padding-left: var(--space-2);
+        padding-right: var(--space-2);
+    }
+
+    .tax-add-layout .tax-form-card > .card-body {
+        padding-top: var(--space-3);
+        padding-bottom: var(--space-3);
+    }
+
+    .tax-add-layout .tax-back-btn {
+        width: 100%;
+    }
+}

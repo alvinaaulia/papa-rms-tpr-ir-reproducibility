@@ -1,0 +1,98 @@
+.papa-task-toast-host {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 10060;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.65rem;
+    max-width: min(92vw, 380px);
+    pointer-events: none;
+}
+
+.papa-task-toast {
+    pointer-events: auto;
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.18);
+    border-left: 4px solid #6777ef;
+    padding: 0.85rem 2.25rem 0.85rem 0.9rem;
+    position: relative;
+    animation: papaTaskToastIn 0.28s ease-out;
+    color: #34395e;
+}
+
+.papa-task-toast--warning {
+    border-left-color: #ffa426;
+}
+
+.papa-task-toast--info {
+    border-left-color: #6777ef;
+}
+
+.papa-task-toast--out {
+    opacity: 0;
+    transform: translateX(12px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.papa-task-toast__title {
+    font-weight: 700;
+    font-size: 0.92rem;
+    margin-bottom: 0.25rem;
+    line-height: 1.3;
+}
+
+.papa-task-toast__message {
+    font-size: 0.84rem;
+    line-height: 1.45;
+    margin: 0;
+    color: #6c757d;
+}
+
+.papa-task-toast__time {
+    font-size: 0.75rem;
+    color: #6777ef;
+    margin-top: 0.35rem;
+}
+
+.papa-task-toast__close {
+    position: absolute;
+    top: 0.45rem;
+    right: 0.55rem;
+    border: 0;
+    background: transparent;
+    color: #98a6ad;
+    font-size: 1.1rem;
+    line-height: 1;
+    padding: 0.15rem 0.35rem;
+    cursor: pointer;
+}
+
+.papa-task-toast__close:hover {
+    color: #34395e;
+}
+
+.papa-task-toast__link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.papa-task-toast__link:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+@keyframes papaTaskToastIn {
+    from {
+        opacity: 0;
+        transform: translateX(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

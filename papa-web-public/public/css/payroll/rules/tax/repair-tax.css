@@ -1,0 +1,186 @@
+.repair-page-card {
+            border-radius: 16px;
+            border: 1px solid #e5e7eb;
+            padding: 24px;
+            background: #fff;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, .04);
+        }
+
+        .repair-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .repair-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+
+        .repair-sub {
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .repair-intro {
+            border: 1px solid #dbeafe;
+            background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 16px;
+        }
+
+        .repair-intro-title {
+            font-size: 13px;
+            font-weight: 800;
+            color: #1d4ed8;
+            margin-bottom: 3px;
+        }
+
+        .repair-intro-text {
+            color: #475569;
+            font-size: 12px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .repair-form {
+            --tax-control-radius: 4px;
+        }
+
+        .repair-form label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+
+        .repair-form .tax-field-label-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-height: 22px;
+            margin-bottom: 8px;
+        }
+
+        .repair-form .tax-code-label-row {
+            justify-content: space-between;
+        }
+
+        .repair-form .tax-field-label-row label {
+            margin-bottom: 0;
+            line-height: 1.35;
+        }
+
+        .repair-form .tax-code-tools {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .repair-form .tax-code-tools .btn-link {
+            display: inline-flex;
+            align-items: center;
+            color: #2563eb;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.2;
+            text-decoration: none;
+        }
+
+        .repair-form .tax-code-tools .btn-link:hover,
+        .repair-form .tax-code-tools .btn-link:focus {
+            color: #1d4ed8;
+            text-decoration: underline;
+        }
+
+        .repair-form .tax-code-suggestion {
+            color: #64748b !important;
+        }
+
+        .repair-form .tax-code-suggestion.is-warning {
+            color: #b45309 !important;
+        }
+
+        .repair-form .tax-code-warning {
+            display: none;
+            margin-top: 6px;
+            color: #b91c1c;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.45;
+        }
+
+        .repair-form .tax-code-warning.show {
+            display: block;
+        }
+
+        .repair-form .form-group {
+            margin-bottom: 12px;
+        }
+
+        .repair-form .form-control {
+            border-radius: var(--tax-control-radius);
+            border: 1px solid #dbe3ee;
+            min-height: 42px;
+            padding: 9px 12px;
+            box-shadow: none;
+            color: #0f172a;
+            font-size: 14px;
+        }
+
+        .repair-form .select2-container--default .select2-selection--single {
+            border-radius: var(--tax-control-radius);
+        }
+
+        .repair-form textarea.form-control {
+            min-height: 96px;
+            resize: vertical;
+        }
+
+        .repair-form .form-control:focus {
+            border-color: #93c5fd;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, .12);
+        }
+
+        .field-panel {
+            border: 1px solid #e8edf4;
+            border-radius: 12px;
+            background: #fcfdff;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+
+        .field-panel-title {
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: .05em;
+            color: #475569;
+            margin-bottom: 12px;
+        }
+
+        .form-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            border-top: 1px solid #edf2f7;
+            padding-top: 16px;
+            margin-top: 4px;
+        }
+
+        .form-footer-note {
+            font-size: 12px;
+            color: #64748b;
+            line-height: 1.6;
+            max-width: 420px;
+        }

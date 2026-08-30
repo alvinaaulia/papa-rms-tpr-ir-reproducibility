@@ -1,0 +1,142 @@
+.tax-summary {
+    margin-bottom: 0;
+}
+
+.tax-summary-card {
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .04);
+    margin-bottom: 1.5rem;
+}
+
+.tax-stat-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 14px 16px;
+    background: #fff;
+    height: 100%;
+}
+
+.tax-stat-label {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.tax-stat-value {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+    color: #111827;
+}
+
+.tax-stat-value.is-active {
+    color: #166534;
+}
+
+.tax-stat-value.is-inactive {
+    color: #b91c1c;
+}
+
+.approval-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, .04);
+}
+
+.approval-tabs {
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    background: #f8fafc;
+    padding: 6px;
+    border-radius: 14px;
+}
+
+.approval-tab {
+    border: 0;
+    background: transparent;
+    color: #475569;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.approval-tab.active {
+    background: #fff;
+    color: #0f172a;
+    box-shadow: 0 8px 18px rgba(15, 23, 42, .08);
+}
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-draft {
+    background: #e0f2fe;
+    color: #075985;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-scheduled {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.status-approved {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.tax-name {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.tax-code {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.approval-table thead th {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #64748b;
+    letter-spacing: .06em;
+    border-top: 0;
+    white-space: nowrap;
+}
+
+.approval-table tbody td {
+    vertical-align: middle;
+    border-color: #f1f1f4;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.approval-table tbody tr:hover {
+    background-color: #fcfcfd;
+}

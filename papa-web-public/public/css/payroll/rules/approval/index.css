@@ -1,0 +1,175 @@
+.approval-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, .04);
+        }
+
+        .rule-card {
+            border-radius: 12px;
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, .04);
+        }
+
+        .rule-stats {
+            margin-bottom: 0;
+        }
+
+        .rule-stat-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 14px 16px;
+            background: #fff;
+            height: 100%;
+        }
+
+        .rule-stat-label {
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 6px;
+        }
+
+        .rule-stat-value {
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 1;
+            color: #111827;
+        }
+
+        .rule-stat-value.is-active {
+            color: #166534;
+        }
+
+        .rule-stat-value.is-inactive {
+            color: #b91c1c;
+        }
+
+        .summary-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            border-radius: 999px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-weight: 700;
+        }
+
+        .summary-box i {
+            color: #2563eb;
+        }
+
+        @media (max-width: 768px) {
+            .section-header {
+                align-items: flex-start !important;
+            }
+        }
+
+        .table thead th {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: .07em;
+            color: #64748b;
+            border-top: 0;
+            white-space: nowrap;
+        }
+
+        .content-card-header {
+            padding: 18px 20px;
+            border-bottom: 1px solid #eef2f7;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .content-card-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+        }
+
+        .content-card-subtitle {
+            margin-top: 4px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .content-card-body {
+            padding: 20px;
+        }
+
+        .approval-tabs {
+            display: inline-flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            background: #f8fafc;
+            padding: 6px;
+            border-radius: 14px;
+            flex-wrap: wrap;
+        }
+
+        .approval-tab {
+            border: 0;
+            background: transparent;
+            color: #475569;
+            font-weight: 700;
+            border-radius: 10px;
+            padding: 10px 14px;
+            cursor: pointer;
+        }
+
+        .approval-tab.active {
+            background: #fff;
+            color: #0f172a;
+            box-shadow: 0 8px 18px rgba(15, 23, 42, .08);
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        .muted-note {
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .status-pending {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .status-approved {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .status-rejected {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .status-draft {
+            background: #e0f2fe;
+            color: #075985;
+        }
+
+        .status-inactive {
+            background: #e5e7eb;
+            color: #374151;
+        }

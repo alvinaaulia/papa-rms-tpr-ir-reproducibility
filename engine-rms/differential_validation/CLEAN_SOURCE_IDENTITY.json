@@ -1,0 +1,16 @@
+{
+  "artifact_version": "4.0",
+  "run_id": "wsl-clean-20260802T090158Z",
+  "source_tag": "tpr-ir-clean-closure-v4",
+  "engine_commit": "069581549fadaa8f74281722592c5bfa68ae4053",
+  "validation_commit": "069581549fadaa8f74281722592c5bfa68ae4053",
+  "laravel_commit": "269c6a656804c9ef11078539d65850f93a23f577",
+  "clean_clone_status": "CLEAN",
+  "source_access_method": "COMMIT_PINNED_LOCAL_CLONE",
+  "engine_source_archive_sha256": "8204fdc441b59efb21d537bb6014a6aff408206da658b53768fe5e2a3f85e5f5",
+  "laravel_source_archive_sha256": "1beea8add68d7a8de975c4788ec885d8feaf0259eff2b3996dddf002e9772614",
+  "go_sum_sha256": "74bfff6eac7955083f3aaeee767e71ac832edc1d0459c270d133176720f6d021",
+  "composer_lock_sha256": "0f8255168a3550c4da1e7f3b0def98449f1e497c684cf1019a156fe8434cc736",
+  "python_requirements_sha256": "379de26d63aa7bb7f6516b75f9de4d7c2db020ba7ed9cd7f929ff00da080f18a",
+  "source_identity_evidence": "runs/clean-environment/wsl-clean-20260802T090158Z/raw-logs/source-identity.log"
+}

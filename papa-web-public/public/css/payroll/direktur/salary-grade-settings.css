@@ -1,0 +1,243 @@
+.grade-card {
+            border-radius: 12px;
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, .04);
+        }
+
+        .grade-stats {
+            margin-bottom: 1.5rem;
+        }
+
+        .grade-stat-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 14px 16px;
+            background: #fff;
+            height: 100%;
+        }
+
+        .grade-stat-label {
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 6px;
+        }
+
+        .grade-stat-value {
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 1;
+            color: #111827;
+            margin-bottom: 6px;
+        }
+
+        .grade-stat-value.is-active {
+            color: #166534;
+        }
+
+        .grade-stat-note {
+            font-size: 12px;
+            color: #9ca3af;
+            line-height: 1.5;
+        }
+
+        .grade-tools {
+            display: flex;
+            gap: 12px;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .grade-action {
+            margin-left: auto;
+        }
+
+        .grade-filter-bar {
+            margin-bottom: 0;
+            max-width: 260px;
+        }
+
+        .grade-category-filter {
+            margin-bottom: 0;
+            max-width: 260px;
+        }
+
+        .grade-search-bar {
+            margin-bottom: 0;
+            flex: 1;
+            min-width: 220px;
+            max-width: 360px;
+        }
+
+        .grade-table thead th {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #6b7280;
+            letter-spacing: .5px;
+            border-top: 0;
+            white-space: nowrap;
+        }
+
+        .grade-table td {
+            vertical-align: middle;
+        }
+
+        .grade-name {
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .grade-sub {
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        .badge-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .badge-aktif {
+            background: #e8f7ec;
+            color: #166534;
+        }
+
+        .badge-nonaktif {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .badge-category {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            background: #eff6ff;
+            color: #1d4ed8;
+            white-space: nowrap;
+        }
+
+        .grade-table .btn-edit,
+        .grade-table .btn-delete {
+            width: 72px;
+            text-align: center;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .grade-table tbody td:last-child .d-flex {
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+
+        .grade-empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: #6b7280;
+        }
+
+        .grade-empty-state i {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #cbd5e1;
+        }
+
+        .grade-footer-meta {
+            font-size: 13px;
+            color: #6b7280;
+        }
+
+        .grade-modal .modal-content {
+            border: 0;
+            border-radius: 12px;
+            box-shadow: 0 18px 45px rgba(15, 23, 42, .15);
+        }
+
+        .grade-modal .modal-header {
+            border-bottom: 1px solid #e5e7eb;
+            padding: 1rem 1.5rem;
+        }
+
+        .grade-modal .modal-title {
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .grade-modal .modal-body {
+            padding: 1.25rem 1.5rem;
+        }
+
+        .grade-modal .modal-footer {
+            border-top: 1px solid #e5e7eb;
+            padding: 1rem 1.5rem;
+        }
+
+        .grade-modal .form-group label {
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: .4rem;
+        }
+
+        .grade-form-note {
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            border: 1px solid #dbeafe;
+            background: #eff6ff;
+            color: #1e3a8a;
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .required-star {
+            color: #dc2626;
+            font-weight: 700;
+        }
+
+        .grade-form-hint {
+            display: block;
+            margin-top: 6px;
+            font-size: 12px;
+            color: #6b7280;
+            line-height: 1.4;
+        }
+
+        .grade-form-hint.is-invalid-range {
+            color: #b91c1c;
+        }
+
+        @media (max-width: 768px) {
+            .grade-action {
+                margin-left: 0;
+            }
+
+            .grade-filter-bar,
+            .grade-category-filter,
+            .grade-search-bar,
+            .grade-action {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .grade-action .btn {
+                width: 100%;
+            }
+
+            .grade-table .btn-edit,
+            .grade-table .btn-delete {
+                width: 68px;
+            }
+        }

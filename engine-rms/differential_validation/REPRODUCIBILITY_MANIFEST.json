@@ -1,0 +1,33 @@
+{
+  "artifact_version": "4.0",
+  "generated_at": "2026-08-02T10:28:58.545377+00:00",
+  "run_id": "wsl-clean-20260802T090158Z",
+  "status": "PASS",
+  "decision": "J",
+  "runner_type": "WSL_NATIVE",
+  "docker": "NOT_APPLICABLE",
+  "primary_command": "make clean-validate-wsl",
+  "final_exit_code": 0,
+  "source_identity": "CLEAN_SOURCE_IDENTITY.json",
+  "run_manifest": "runs/clean-environment/wsl-clean-20260802T090158Z/manifest.json",
+  "command_results": "runs/clean-environment/wsl-clean-20260802T090158Z/command-results.json",
+  "hash_verification": "CLEAN_HASH_VERIFICATION_REPORT.json",
+  "domain_status": "NOT_AUTHORITATIVE_BUSINESS_ORACLE / DOMAIN_VALIDATION_PENDING",
+  "temporal_replay": "NOT_STARTED",
+  "report_sha256": {
+    "RUNNER_AVAILABILITY_REPORT.md": "b17d58aa49fd0b63aa6d4030bbb3c1680ecc04922fef20f58bc82a555e3ec8ad",
+    "PRIVATE_REPOSITORY_ACCESS_REPORT.md": "c796fcad44b2f647964e0b98089e5573e0840a540c038c77c852d55d2ee32211",
+    "SERVICE_READINESS_REPORT.md": "4a59e15dc980ae322d796d7ced45126bf5842c366b8b6c12295890f8244e1206",
+    "CLEAN_ENVIRONMENT_EXECUTION_REPORT.md": "ecde80c1d9894133989daf414e2c415c46463a3e296f614d708095c8b843d164",
+    "DIFFERENTIAL_VALIDATION_FINAL_REPORT_V4.md": "3b506c9ff9fcdb8c32ec7aa3af593d7c802e8eae15c35f47ba93eb34e2691626",
+    "CODE_CHANGE_REPORT.md": "ee50913402690e5ebe4e0b5f6aacbc3949fb08ded1b16e7a84a79aded1128d0f"
+  },
+  "evidence_sha256": {
+    "manifest.json": "44242afda46b11d00fa9d7a07134cd87476fae59212de1af386d156d2edbb4a0",
+    "command-results.json": "3c30bb38e70a6c4706ae5852293481a7e5a517760db2f267fc190128ac4af2ba",
+    "environment.json": "becde331dafc5f13b02a9df8287973453e87b5116aa88185075c2854620fc531",
+    "image-digests.json": "ab557f4d35b41c10960270bee96d7fdeb312bfa21fc45e2b3039eb2238d9d5b0",
+    "source-identity.json": "cc7569f30ed87a867d75695efe79036179c00df3d6e6642c04c9891bdb10f1df",
+    "hash-verification.json": "ac1e120bf06a09f0ead81abd1075bcb22229290d8580969aad6ec7c7e109814f"
+  }
+}

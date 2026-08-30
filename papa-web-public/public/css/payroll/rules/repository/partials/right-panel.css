@@ -1,0 +1,417 @@
+.right-panel-stack {
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        background: #ffffff;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .sim-section {
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px;
+        background: #ffffff;
+    }
+
+    .sim-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: #111827;
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .sim-caption {
+        font-size: 12px;
+        color: #6b7280;
+        line-height: 1.5;
+    }
+
+    .rule-review-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+        align-items: stretch;
+    }
+
+    .rule-review-grid .sim-section {
+        min-width: 0;
+    }
+
+    .rule-summary-section,
+    .rule-formula-section {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .rule-summary-section .rule-human-summary {
+        flex: 1 1 auto;
+        min-height: 180px;
+    }
+
+    .builder-inline-guidance {
+        border: 1px solid #dbeafe;
+        background: #f8fbff;
+        color: #1e3a8a;
+        border-radius: 10px;
+        padding: 8px 10px;
+        font-size: 12px;
+        line-height: 1.45;
+    }
+
+    .action-formula-preview {
+        border: 1px dashed #cbd5e1;
+        border-radius: 10px;
+        background: #f8fafc;
+        min-width: 0;
+        padding: 10px 12px;
+    }
+
+    .action-formula-preview-label {
+        font-size: 12px;
+        color: #64748b;
+        margin-bottom: 4px;
+        font-weight: 600;
+    }
+
+    #actionFormulaPreviewText {
+        display: block;
+        font-size: 13px;
+        color: #0f172a;
+        max-height: 120px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        overflow: auto;
+    }
+
+    .formula-readable-text {
+        font-size: 13px;
+        color: #0f172a;
+        line-height: 1.5;
+        max-height: 120px;
+        overflow-y: auto;
+        overflow-wrap: anywhere;
+        white-space: normal;
+    }
+
+    .semantic-validation-box {
+        border: 1px solid #fde68a;
+        background: #fffbeb;
+        border-radius: 10px;
+        max-height: 150px;
+        overflow-y: auto;
+        padding: 10px 12px;
+    }
+
+    .semantic-validation-title {
+        font-size: 12px;
+        font-weight: 700;
+        color: #92400e;
+        margin-bottom: 6px;
+    }
+
+    .semantic-validation-list {
+        padding-left: 18px;
+        margin: 0;
+    }
+
+    .semantic-validation-list li {
+        font-size: 12px;
+        line-height: 1.5;
+        color: #334155;
+        margin-bottom: 4px;
+    }
+
+    .semantic-validation-list li:last-child {
+        margin-bottom: 0;
+    }
+
+    .semantic-warning-high {
+        color: #b91c1c;
+    }
+
+    .semantic-warning-medium {
+        color: #b45309;
+    }
+
+    .semantic-warning-low {
+        color: #1d4ed8;
+    }
+
+    .sim-button {
+        width: 100%;
+        height: 46px;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-top: 12px;
+    }
+
+    .sim-button.is-loading {
+        cursor: wait;
+        opacity: .9;
+    }
+
+    .sim-results {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .sim-status-note {
+        border-radius: 10px;
+        padding: 10px 12px;
+        background: #f8fafc;
+        border: 1px dashed #cbd5e1;
+        color: #475569;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .result-card {
+        margin-top: 0;
+    }
+
+    .confidence-high {
+        background: #ecfdf5;
+        border-color: #86efac;
+    }
+
+    .confidence-medium {
+        background: #fffbeb;
+        border-color: #fcd34d;
+    }
+
+    .confidence-low {
+        background: #fef2f2;
+        border-color: #fca5a5;
+    }
+
+    .confidence-neutral {
+        background: #f8fafc;
+        border-color: #cbd5e1;
+    }
+
+    .wizard-facts-preview {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        min-width: 0;
+    }
+
+    .wizard-rule-info-card {
+        border: 1px solid #dbeafe;
+        border-radius: 12px;
+        background: #eff6ff;
+        box-shadow: inset 3px 0 0 #3b82f6;
+        padding: 12px;
+        min-width: 0;
+    }
+
+    .wizard-employee-card {
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        background: #ffffff;
+        padding: 12px;
+        min-width: 0;
+    }
+
+    .wizard-rule-info-head,
+    .wizard-employee-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: flex-start;
+        margin-bottom: 10px;
+    }
+
+    .wizard-rule-info-title,
+    .wizard-employee-name {
+        color: #0f172a;
+        font-size: 13px;
+        font-weight: 800;
+        line-height: 1.35;
+    }
+
+    .wizard-rule-info-subtitle,
+    .wizard-employee-meta {
+        color: #64748b;
+        font-size: 11px;
+        line-height: 1.45;
+        margin-top: 3px;
+        overflow-wrap: anywhere;
+    }
+
+    .wizard-rule-info-badge,
+    .wizard-employee-badge {
+        border-radius: 999px;
+        flex: 0 0 auto;
+        font-size: 11px;
+        font-weight: 800;
+        line-height: 1;
+        padding: 6px 9px;
+        white-space: nowrap;
+    }
+
+    .wizard-rule-info-badge {
+        background: #dbeafe;
+        color: #1d4ed8;
+    }
+
+    .wizard-employee-badge.is-match {
+        background: #dcfce7;
+        color: #15803d;
+    }
+
+    .wizard-employee-badge.is-skip {
+        background: #fee2e2;
+        color: #b91c1c;
+    }
+
+    .wizard-rule-info-grid,
+    .wizard-employee-data-grid,
+    .wizard-payroll-result-grid {
+        display: grid;
+        gap: 10px;
+        min-width: 0;
+    }
+
+    .wizard-rule-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wizard-employee-data-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 8px;
+    }
+
+    .wizard-payroll-result-grid {
+        border-top: 1px solid #e5e7eb;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 12px;
+        padding-top: 12px;
+    }
+
+    .wizard-rule-info-item,
+    .wizard-fact-item,
+    .wizard-payroll-result-box {
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        background: #ffffff;
+        padding: 9px 10px;
+        min-width: 0;
+    }
+
+    .wizard-rule-info-card .wizard-rule-info-item {
+        background: #ffffff;
+        border-color: #bfdbfe;
+    }
+
+    .wizard-rule-info-item.is-wide {
+        grid-column: 1 / -1;
+    }
+
+    .wizard-rule-info-label,
+    .wizard-fact-label,
+    .wizard-payroll-result-label {
+        display: block;
+        color: #64748b;
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.35;
+        margin-bottom: 4px;
+    }
+
+    .wizard-rule-info-value,
+    .wizard-fact-value,
+    .wizard-payroll-result-value {
+        display: block;
+        color: #0f172a;
+        font-size: 12px;
+        font-weight: 800;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .wizard-payroll-result-box.is-total {
+        background: #ecfdf5;
+        border-color: #bbf7d0;
+    }
+
+    .wizard-facts-page-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .wizard-rate-result-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .wizard-generated-components {
+        display: inline-flex;
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .wizard-generated-component {
+        color: #0f172a;
+        font-weight: 800;
+    }
+
+    .wizard-facts-pagination {
+        align-items: center;
+        border-top: 1px solid #e5e7eb;
+        display: flex;
+        gap: 10px;
+        justify-content: space-between;
+        margin-top: 10px;
+        padding-top: 12px;
+        flex-wrap: wrap;
+    }
+
+    .wizard-facts-page-info,
+    .wizard-facts-page-number {
+        color: #64748b;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .wizard-facts-page-actions {
+        align-items: center;
+        display: flex;
+        gap: 8px;
+        margin-left: auto;
+    }
+
+    .wizard-facts-page-actions .btn {
+        border-radius: 9px;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 7px 10px;
+    }
+
+    @media (max-width: 992px) {
+        .rule-review-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .rule-summary-section .rule-human-summary {
+            min-height: 0;
+        }
+
+        .wizard-rule-info-grid,
+        .wizard-employee-data-grid,
+        .wizard-payroll-result-grid,
+        .wizard-rate-result-row {
+            grid-template-columns: 1fr;
+        }
+    }

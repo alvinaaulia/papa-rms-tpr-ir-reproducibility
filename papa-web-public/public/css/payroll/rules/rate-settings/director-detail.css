@@ -1,0 +1,157 @@
+.rate-detail-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, .04);
+    overflow: hidden;
+}
+
+.rate-detail-hero {
+    padding: 22px;
+    border-bottom: 1px solid #eef2f7;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.hero-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+    line-height: 1.35;
+}
+
+.hero-subtitle {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.hero-status {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.rate-detail-section {
+    padding: 20px 22px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.rate-detail-section.section-no-border {
+    border-bottom: 0;
+}
+
+.section-heading {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 14px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.info-grid.compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.info-item {
+    border: 1px solid #e8edf5;
+    border-radius: 12px;
+    background: #fbfcfe;
+    padding: 12px 14px;
+}
+
+.info-item.info-item-full {
+    grid-column: 1 / -1;
+}
+
+.info-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: #64748b;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.info-value {
+    color: #334155;
+    font-weight: 600;
+    line-height: 1.7;
+    word-break: break-word;
+}
+
+.decision-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.decision-card {
+    border: 1px solid #e8edf5;
+    border-radius: 12px;
+    background: #fff;
+    padding: 14px;
+}
+
+.decision-approve {
+    border-color: #c7edd4;
+    background: #f6fdf8;
+}
+
+.decision-reject {
+    border-color: #ffd7d7;
+    background: #fff8f8;
+}
+
+.decision-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.decision-card .form-control {
+    border-radius: 10px;
+    border-color: #dbe3ee;
+    min-height: 96px;
+    resize: vertical;
+}
+
+.decision-empty {
+    border-radius: 12px;
+}
+
+@media (max-width: 991.98px) {
+    .info-grid,
+    .info-grid.compact {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .decision-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .rate-detail-hero,
+    .rate-detail-section {
+        padding: 16px;
+    }
+
+    .hero-title {
+        font-size: 20px;
+    }
+
+    .info-grid,
+    .info-grid.compact {
+        grid-template-columns: 1fr;
+    }
+}

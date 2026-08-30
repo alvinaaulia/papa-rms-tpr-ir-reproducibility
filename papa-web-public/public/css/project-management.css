@@ -1,0 +1,262 @@
+.project-management-page .section-header h1 {
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.project-management-page .table-project th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: #8a94a6;
+    font-weight: 600;
+    border-bottom: 1px solid #f1f3f5;
+    white-space: nowrap;
+}
+
+.project-management-page .table-project td {
+    font-size: 14px;
+    color: #344054;
+    vertical-align: middle;
+    padding: 14px 10px;
+    white-space: nowrap;
+}
+
+.project-management-page .status-badge-processing {
+    background: #fff3cd;
+    color: #b7791f;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-management-page .status-badge-done {
+    background: #d3f9d8;
+    color: #2b8a3e;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-management-page .avatar-stack {
+    display: flex;
+    align-items: center;
+}
+
+.project-management-page .avatar-stack img {
+    display: none;
+}
+
+.project-management-page .avatar-stack .avatar-initial {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    margin-left: -10px;
+    background-color: #e11d48;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.project-management-page .avatar-stack .avatar-initial:first-child {
+    margin-left: 0;
+}
+
+/* Progress bar di tabel proyek */
+.project-management-page .progress {
+    height: 6px;
+    background-color: #edf2f7;
+    border-radius: 10px;
+}
+
+.project-management-page .progress-bar {
+    border-radius: 10px;
+}
+
+/* Tier warna progres — menggantikan warna default merah dari style.css */
+.project-management-page .progress-bar.project-progress-tier--empty {
+    background-color: #dee2e6;
+}
+
+.project-management-page .progress-bar.project-progress-tier--low {
+    background-color: #fa5252;
+}
+
+.project-management-page .progress-bar.project-progress-tier--mid {
+    background-color: #fd7e14;
+}
+
+.project-management-page .progress-bar.project-progress-tier--high {
+    background-color: #fab005;
+}
+
+.project-management-page .progress-bar.project-progress-tier--blue {
+    background-color: #339af0;
+}
+
+.project-management-page .progress-bar.project-progress-tier--complete {
+    background-color: #2f9e44;
+}
+
+/* Kolom progres dibuat lebih panjang dan memaksa tabel bisa discroll horizontal */
+.project-management-page .table-project th:nth-child(6),
+.project-management-page .table-project td:nth-child(6) {
+    min-width: 150px; /* sebelumnya sekitar 180px via inline style */
+}
+
+.project-management-page .card-project {
+    border-radius: 12px;
+    border: 1px solid #f1f3f5;
+}
+
+.project-management-page .filter-label {
+    font-size: 13px;
+    color: #6c757d;
+}
+
+.project-management-page .form-control-sm {
+    font-size: 13px;
+    border-radius: 6px;
+}
+
+.project-management-page .btn-view {
+    font-size: 13px;
+    color: #6c757d;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.project-management-page .btn-view:hover {
+    color: #212529;
+    text-decoration: none;
+}
+
+.project-management-page .project-action-buttons {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+.project-management-page .btn-edit-project {
+    font-size: 13px;
+    color: #6c757d;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.project-management-page .btn-edit-project:hover {
+    color: #212529;
+    text-decoration: none;
+}
+
+.project-management-page .table-responsive {
+    overflow-x: auto;
+}
+
+.project-management-page .btn-add-project {
+    background-color: #e03131;
+    border: 1px solid #e03131;
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 18px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.project-management-page .btn-add-project:hover,
+.project-management-page .btn-add-project:focus,
+.project-management-page .btn-add-project:active {
+    background-color: #c92a2a !important;
+    border-color: #c92a2a !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+.project-management-page .custom-select-sm {
+    height: 32px !important;
+    font-size: 13px;
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+    border-radius: 6px;
+}
+
+.project-management-page .custom-input-sm {
+    height: 30px !important;
+    padding: 4px 30px 4px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+.project-management-page .search-wrapper {
+    position: relative;
+    width: 220px;
+}
+
+.project-management-page .search-wrapper i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 13px;
+    color: #9aa0a6;
+}
+
+.project-management-page .progress-text {
+    font-size: 12px;
+    font-weight: 600;
+    color: #212529;
+}
+
+.project-management-page .progress-done-icon {
+    font-size: 18px;
+    color: #2f9e44;
+}
+
+/* Modal tambah anggota - PM */
+.member-list {
+    border: 1px solid #f1f3f5;
+    border-radius: 8px;
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+.member-item {
+    border: none;
+    padding: 10px 14px;
+}
+
+.member-avatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.member-close-btn {
+    border-radius: 8px;
+    padding: 6px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid #adb5bd;
+    color: #495057;
+    background-color: #ffffff;
+}
+
+.member-close-btn:hover,
+.member-close-btn:focus {
+    background-color: #f1f3f5;
+    color: #212529;
+    border-color: #868e96;
+}
+

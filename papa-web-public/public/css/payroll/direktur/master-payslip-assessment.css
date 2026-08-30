@@ -1,0 +1,191 @@
+.assessment-page .assessment-grid {
+    row-gap: 1rem;
+}
+
+.assessment-page .assessment-card,
+.assessment-page .assessment-preview-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .05);
+}
+
+.assessment-page .assessment-card .card-header,
+.assessment-page .assessment-preview-card .card-header {
+    border-bottom: 1px solid #eef2f7;
+    padding: 14px 18px;
+}
+
+.assessment-page .assessment-card .card-header h4,
+.assessment-page .assessment-preview-card .card-header h4 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.assessment-page .assessment-card .card-body,
+.assessment-page .assessment-preview-card .card-body {
+    padding: 18px;
+}
+
+.assessment-page .assessment-form-section {
+    border: 1px solid #e7ecf3;
+    border-radius: 12px;
+    background: #fbfdff;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.assessment-page .assessment-form-section:last-of-type {
+    margin-bottom: 0;
+}
+
+.assessment-page .assessment-section-title {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.assessment-page .assessment-form label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.assessment-page .assessment-form .form-group {
+    margin-bottom: 12px;
+}
+
+.assessment-page .assessment-form .form-group:last-child {
+    margin-bottom: 0;
+}
+
+.assessment-page .assessment-form .form-control {
+    min-height: 40px;
+    border-radius: 10px;
+    border-color: #dbe3ee;
+    font-size: 13px;
+}
+
+.assessment-page .select2-container {
+    width: 100% !important;
+}
+
+.assessment-page .select2-container--default .select2-selection--single {
+    min-height: 40px;
+    border-radius: 10px;
+    border-color: #dbe3ee;
+    display: flex;
+    align-items: center;
+}
+
+.assessment-page .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #334155;
+    font-size: 13px;
+    line-height: 38px;
+    padding-left: 12px;
+    padding-right: 30px;
+}
+
+.assessment-page .select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 38px;
+    right: 8px;
+}
+
+.assessment-page .assessment-form textarea.form-control {
+    min-height: 88px;
+    resize: vertical;
+}
+
+.assessment-page .assessment-score-grid .form-group {
+    height: 100%;
+}
+
+.assessment-page .assessment-actions {
+    margin-top: 14px;
+}
+
+.assessment-page .assessment-actions .btn {
+    min-width: 220px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.assessment-page .assessment-preview-wrap {
+    position: sticky;
+    top: 96px;
+}
+
+.assessment-page .preview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.assessment-page .preview-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    padding: 10px 12px;
+}
+
+.assessment-page .preview-item-wide {
+    grid-column: 1 / -1;
+}
+
+.assessment-page .preview-value,
+.assessment-page .preview-score,
+.assessment-page .preview-salary {
+    margin-top: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.assessment-page .preview-score {
+    color: #1d4ed8;
+}
+
+.assessment-page .preview-salary {
+    color: #166534;
+}
+
+.assessment-page .preview-breakdown-box {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #f8fafc;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #334155;
+    line-height: 1.55;
+}
+
+.assessment-page .assessment-preview-card .alert {
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.55;
+    background: #f8fafc;
+}
+
+@media (max-width: 991px) {
+    .assessment-page .assessment-preview-wrap {
+        position: static;
+    }
+}
+
+@media (max-width: 767px) {
+    .assessment-page .preview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assessment-page .assessment-actions .btn {
+        min-width: 100%;
+        width: 100%;
+    }
+}

@@ -1,0 +1,181 @@
+{
+  "artifact_version": "2.0",
+  "captured_at": "2026-08-01T10:26:16.000003+00:00",
+  "frozen_pre_hardening": {
+    "engine_and_package_commit": "d6004755fa6dd0c8d6be01f84b851f0b50d8a12f",
+    "laravel_commit": "4f2e402b07811ae90f846cdcc3c7d9f6df5bd411",
+    "engine_branch": "main",
+    "laravel_branch": "main",
+    "tracked_worktrees_clean": true
+  },
+  "current_changes": [
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": ".github/workflows/differential-validation.yml",
+      "category": "other"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/.env.example",
+      "category": "other"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/Dockerfile.laravel",
+      "category": "other"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/Dockerfile.validation",
+      "category": "other"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/FROZEN_EVIDENCE_BASELINE.json",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/Makefile",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/REPRODUCIBILITY_GUIDE.md",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/artifact-schemas/e2e-trace.schema.json",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/artifact/README.md",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/artifact/artifact-manifest.json",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/docker-compose.yml",
+      "category": "other"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/package_artifact.py",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/run_all.sh",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/fixed/full_pipeline_e2e.json",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/fixed/raw-logs/e2e-hardening-junit.xml",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/fixed/raw-logs/e2e-hardening.meta.json",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/fixed/raw-logs/e2e-hardening.stdout.log",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/hardening/raw-logs/laravel-tests-hardening.meta.json",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/hardening/raw-logs/laravel-tests-hardening.stdout.log",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/runs/hardening/raw-logs/laravel-tests-hardening.xml",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": " M",
+      "path": "differential_validation/validate_artifacts.py",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": "??",
+      "path": "differential_validation/clean_validate.sh",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": "??",
+      "path": "differential_validation/finalize_clean_run.py",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": "??",
+      "path": "differential_validation/generate_clean_closure.py",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "engine-rms",
+      "status": "??",
+      "path": "differential_validation/runs/fixed/raw-logs/engine-v3.stderr.log",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": "??",
+      "path": "differential_validation/runs/fixed/raw-logs/engine-v3.stdout.log",
+      "category": "generated_artifact_or_evidence"
+    },
+    {
+      "repository": "engine-rms",
+      "status": "??",
+      "path": "differential_validation/scripts/clean_compose.sh",
+      "category": "source_or_pipeline_change"
+    },
+    {
+      "repository": "papa-website-v2",
+      "status": " M",
+      "path": "tests/Feature/DifferentialFullPipelineE2ETest.php",
+      "category": "test_change"
+    }
+  ]
+}
